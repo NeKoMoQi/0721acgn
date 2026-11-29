@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-28T02:52:54Z",
+  "utc": "2026-11-29T01:29:31Z",
   "count": 50,
   "probe": {
     "/rank": {
@@ -13,9 +13,9 @@
           "rank": 1
         },
         {
-          "path_word": "dearqad",
+          "path_word": "wanwu1",
           "title": "",
-          "url": "https://www.mangacopy.com/comic/dearqad",
+          "url": "https://www.mangacopy.com/comic/wanwu1",
           "rank": 2
         },
         {
@@ -45,9 +45,9 @@
       "rank": 1
     },
     {
-      "path_word": "dearqad",
+      "path_word": "wanwu1",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/dearqad",
+      "url": "https://www.mangacopy.com/comic/wanwu1",
       "rank": 2
     },
     {
@@ -57,45 +57,45 @@
       "rank": 3
     },
     {
-      "path_word": "wanwu1",
+      "path_word": "dearqad",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/wanwu1",
+      "url": "https://www.mangacopy.com/comic/dearqad",
       "rank": 4
     },
     {
-      "path_word": "pingxingtiantang",
+      "path_word": "wangzhetianxia",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/pingxingtiantang",
+      "url": "https://www.mangacopy.com/comic/wangzhetianxia",
       "rank": 5
-    },
-    {
-      "path_word": "xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
-      "rank": 6
     },
     {
       "path_word": "guichuyinxiong",
       "title": "",
       "url": "https://www.mangacopy.com/comic/guichuyinxiong",
+      "rank": 6
+    },
+    {
+      "path_word": "xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
       "rank": 7
     },
     {
-      "path_word": "quanzhiduzheshijiao",
+      "path_word": "pingxingtiantang",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/quanzhiduzheshijiao",
+      "url": "https://www.mangacopy.com/comic/pingxingtiantang",
       "rank": 8
+    },
+    {
+      "path_word": "juexingliaolajijinenzidongjinenyigonghuiwajiaodere",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/juexingliaolajijinenzidongjinenyigonghuiwajiaodere",
+      "rank": 9
     },
     {
       "path_word": "amjkfqwhydl",
       "title": "",
       "url": "https://www.mangacopy.com/comic/amjkfqwhydl",
-      "rank": 9
-    },
-    {
-      "path_word": "mmszdd",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/mmszdd",
       "rank": 10
     }
   ]
