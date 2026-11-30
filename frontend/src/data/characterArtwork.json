@@ -1942,5 +1942,309 @@
   "43542": {
     "image": "https://grandblue-anime.com/01/core_sys/images/news/00000008/block/00000022/sn_00000014.jpg?1741306218",
     "source": "https://grandblue-anime.com/01/news/index00080000.html"
+  },
+  "924": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/kin2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "925": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/kla2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "926": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/natu2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "927": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/je2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "928": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/eva2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "929": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/hid2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "930": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/geo2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "931": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ru2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "932": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ki2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "933": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/but2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "935": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct14.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "936": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ro2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "937": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ma2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "938": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/gen2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "939": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/sha2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "940": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ka2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "941": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/go2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "942": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ku2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "943": {
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/nan2.jpg",
+    "source": "https://07th-expansion.net/umi_gensaku"
+  },
+  "944": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct02.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "945": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct23.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9027": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25a.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9042": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25c.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9043": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25g.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9174": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25f.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9210": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct24.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9315": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct22.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9316": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct26.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9401": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25b.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9402": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25d.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9403": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct25e.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9637": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct31c.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9638": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct31b.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9881": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct33.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9882": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct34.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9883": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct32.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "9884": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct30.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "10116": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct31a.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "10117": {
+    "image": "https://www.entergram.co.jp/umineko/images/character/ct27.png",
+    "source": "https://www.entergram.co.jp/umineko/character.html"
+  },
+  "19524": {
+    "image": "https://www.date-a-livef-anime.com/images/character/shido.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "site:155": {
+    "image": "https://www.date-a-livef-anime.com/images/character/shido.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "19525": {
+    "image": "https://www.date-a-livef-anime.com/images/character/toka.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "19526": {
+    "image": "https://www.date-a-livef-anime.com/images/character/origami.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "19527": {
+    "image": "https://www.date-a-livef-anime.com/images/character/kotori.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "19528": {
+    "image": "https://www.date-a-livef-anime.com/images/character/yoshino.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "19529": {
+    "image": "https://www.date-a-livef-anime.com/images/character/kurumi.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "site:168": {
+    "image": "https://www.date-a-livef-anime.com/images/character/kurumi.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "20094": {
+    "image": "https://www.date-a-livef-anime.com/images/character/miku.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "site:27": {
+    "image": "https://www.date-a-livef-anime.com/images/character/miku.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "24388": {
+    "image": "https://www.date-a-livef-anime.com/images/character/yuduru.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "site:294": {
+    "image": "https://www.date-a-livef-anime.com/images/character/yuduru.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "24389": {
+    "image": "https://www.date-a-livef-anime.com/images/character/kaguya.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "38063": {
+    "image": "https://www.ryuoh-anime.com/chara/images/01yaichi.png",
+    "source": "https://www.ryuoh-anime.com/chara/index.html"
+  },
+  "38064": {
+    "image": "https://www.ryuoh-anime.com/chara/images/02ai.png",
+    "source": "https://www.ryuoh-anime.com/chara/02ai.html"
+  },
+  "38065": {
+    "image": "https://www.ryuoh-anime.com/chara/images/04ginko.png",
+    "source": "https://www.ryuoh-anime.com/chara/04ginko.html"
+  },
+  "44331": {
+    "image": "https://www.date-a-livef-anime.com/images/character/natsumi.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "44332": {
+    "image": "https://www.date-a-livef-anime.com/images/character/nia.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "44333": {
+    "image": "https://www.date-a-livef-anime.com/images/character/mukuro.webp",
+    "source": "https://www.date-a-livef-anime.com/"
+  },
+  "55844": {
+    "image": "https://www.ryuoh-anime.com/chara/images/03yasha.png",
+    "source": "https://www.ryuoh-anime.com/chara/03yashajin.html"
+  },
+  "55845": {
+    "image": "https://www.ryuoh-anime.com/chara/images/05keika.png",
+    "source": "https://www.ryuoh-anime.com/chara/05keika.html"
+  },
+  "55846": {
+    "image": "https://www.ryuoh-anime.com/chara/images/06mio.png",
+    "source": "https://www.ryuoh-anime.com/chara/06mio.html"
+  },
+  "55847": {
+    "image": "https://www.ryuoh-anime.com/chara/images/07ayano.png",
+    "source": "https://www.ryuoh-anime.com/chara/07ayano.html"
+  },
+  "55848": {
+    "image": "https://www.ryuoh-anime.com/chara/images/08shalrot.png",
+    "source": "https://www.ryuoh-anime.com/chara/08shalrot.html"
+  },
+  "72366": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/1/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72367": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/2/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72368": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/3/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72369": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/13/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72370": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/14/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72371": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/4/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72372": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/15/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72373": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/16/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "72374": {
+    "image": "https://www.nhk-character.com/chara/iruma/wp/wp-content/themes/iruma2026/assets/img/character/7/stand-small.webp",
+    "source": "https://www.nhk-character.com/chara/iruma/character"
+  },
+  "164114": {
+    "image": "https://sp.shonenjump.com/j/rensai/img/20240909/madannoichi_character1.jpg",
+    "source": "https://sp.shonenjump.com/j/rensai/madannoichi/"
+  },
+  "164115": {
+    "image": "https://sp.shonenjump.com/j/rensai/img/20240909/madannoichi_character2.jpg",
+    "source": "https://sp.shonenjump.com/j/rensai/madannoichi/"
+  },
+  "166255": {
+    "image": "https://sp.shonenjump.com/j/rensai/img/20240909/madannoichi_character3.jpg",
+    "source": "https://sp.shonenjump.com/j/rensai/madannoichi/"
+  },
+  "181794": {
+    "image": "https://www.date-a-livef-anime.com/images/character/mio.webp",
+    "source": "https://www.date-a-livef-anime.com/"
   }
 }
