@@ -24,7 +24,9 @@ RELATIONS = {
     2023: "同事", 2024: "亲戚", 2025: "同学", 2026: "同门", 2027: "进化",
     2028: "前身", 2029: "饲主", 2099: "相关角色",
 }
-SOURCE_FIELD = re.compile(r"^[ \t]*\|[ \t]*(?:引用来源|資料來源|资料来源|出典|引用元)[ \t]*=[ \t]*([^\r\n]*)", re.M)
+SOURCE_FIELD_START = r"^[ \t]*\|[ \t]*(?:引用来源|資料來源|资料来源|出典|引用元)[ \t]*=[ \t]*"
+SOURCE_FIELD = re.compile(SOURCE_FIELD_START + r"([^\r\n]*)", re.M)
+EMPTY_SOURCE_BLOCK = re.compile(SOURCE_FIELD_START + r"\{\s*\}[ \t]*\r?$", re.M)
 SOURCE_NOTE = re.compile(
     r"(?im)^\s*[（(【\[]?\s*(?:(?:简介|介紹|介绍|内容|內容|本文|訳文)\s*)?"
     r"(?:转载自|轉載自|轉自|转自|摘自|引用自|译自|譯自|"
@@ -38,7 +40,8 @@ def synopsis_for(row):
     raw = unescape(row.get("summary") or "").strip()
     if not raw:
         return None, "no_text"
-    sources = SOURCE_FIELD.findall(row.get("infobox") or "")
+    infobox = EMPTY_SOURCE_BLOCK.sub("", row.get("infobox") or "")
+    sources = SOURCE_FIELD.findall(infobox)
     if any(source.strip() not in {"", "-", "—", "无", "無", "暂无", "未填写"} for source in sources):
         return None, "external_attribution"
     if SOURCE_NOTE.search(raw) or re.search(r"(?i)https?://|\[url\s*=", raw):
