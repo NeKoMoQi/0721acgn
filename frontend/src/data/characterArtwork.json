@@ -1534,5 +1534,141 @@
   "107086": {
     "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara06.png",
     "source": "https://chiramune.com/chara/06.html"
+  },
+  "74254": {
+    "source": "https://atri-mdm.com/character/?chara=natsuki",
+    "image": "https://atri-mdm.com/assets/img/character/img_natsuki.png"
+  },
+  "74255": {
+    "source": "https://atri-mdm.com/character/?chara=atri",
+    "image": "https://atri-mdm.com/assets/img/character/img_atri.png"
+  },
+  "74525": {
+    "source": "https://atri-mdm.com/character/?chara=minamo",
+    "image": "https://atri-mdm.com/assets/img/character/img_minamo.png"
+  },
+  "74562": {
+    "source": "https://atri-mdm.com/character/?chara=ryuji",
+    "image": "https://atri-mdm.com/assets/img/character/img_ryuji.png"
+  },
+  "74563": {
+    "source": "https://atri-mdm.com/character/?chara=catherine",
+    "image": "https://atri-mdm.com/assets/img/character/img_catherine.png"
+  },
+  "74589": {
+    "source": "https://atri-mdm.com/character/?chara=ririka",
+    "image": "https://atri-mdm.com/assets/img/character/img_ririka.png"
+  },
+  "72529": {
+    "source": "https://summerpockets-anime.jp/character/",
+    "image": "https://summerpockets-anime.jp/wp_summer/wp-content/themes/summerpocket_thema/img/chara/chara14.png"
+  },
+  "71521": {
+    "source": "https://summerpockets-anime.jp/character/",
+    "image": "https://summerpockets-anime.jp/wp_summer/wp-content/themes/summerpocket_thema/img/chara/chara01.png"
+  },
+  "12063": {
+    "source": "https://www.rewrite-anime.tv/character/kotori.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-kotori01.png"
+  },
+  "12065": {
+    "source": "https://www.rewrite-anime.tv/character/chihaya.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-chihaya01.png"
+  },
+  "12072": {
+    "source": "https://www.rewrite-anime.tv/character/akane.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-akane01.png"
+  },
+  "12074": {
+    "source": "https://www.rewrite-anime.tv/character/sizuru.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-sizuru01.png"
+  },
+  "12082": {
+    "source": "https://www.rewrite-anime.tv/character/lucia.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-lucia01.png"
+  },
+  "13111": {
+    "source": "https://www.rewrite-anime.tv/character/kagari.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-kagari01.png"
+  },
+  "12062": {
+    "source": "https://www.rewrite-anime.tv/character/kotaro.html",
+    "image": "https://www.rewrite-anime.tv/assets/img/character/list-kotaro01.png"
+  },
+  "12280": {
+    "source": "https://key.visualarts.gr.jp/product/planetarian/character/",
+    "image": "https://key.visualarts.gr.jp/product/planetarian/character/images/yumemi.jpg"
+  },
+  "113939": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/nagi.webp?202406"
+  },
+  "127059": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/yukimiya.webp?202406"
+  },
+  "127058": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/otoya.webp?202406"
+  },
+  "127057": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/karasu.webp?202406"
+  },
+  "113940": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/reo.webp?202406"
+  },
+  "111743": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/barou.webp?202406"
+  },
+  "127069": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/hiori.webp?202406"
+  },
+  "127067": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/nanase.webp?202406"
+  },
+  "162447": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/oliver.webp?202406"
+  },
+  "162448": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/sendou.webp?202406"
+  },
+  "167077": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/chou.webp?202406"
+  },
+  "167078": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/kitsunezato.webp?202406"
+  },
+  "167079": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/wakatsuki.webp?202406"
+  },
+  "167080": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/hayate.webp?202406"
+  },
+  "167081": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/darai.webp?202406"
+  },
+  "167082": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/niou.webp?202406"
+  },
+  "167083": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/neru.webp?202406"
+  },
+  "127056": {
+    "source": "https://tv.bluelock-pr.com/tv2nd/character/",
+    "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/shidou2.webp?202406"
   }
 }
