@@ -1,5 +1,5 @@
 {
-  "utc": "2026-11-26T02:58:43Z",
+  "utc": "2026-11-30T02:06:09Z",
   "count": 50,
   "probe": {
     "/rank": {
@@ -13,15 +13,15 @@
           "rank": 1
         },
         {
-          "path_word": "dearqad",
-          "title": "",
-          "url": "https://www.mangacopy.com/comic/dearqad",
-          "rank": 2
-        },
-        {
           "path_word": "wanwu1",
           "title": "",
           "url": "https://www.mangacopy.com/comic/wanwu1",
+          "rank": 2
+        },
+        {
+          "path_word": "dearqad",
+          "title": "",
+          "url": "https://www.mangacopy.com/comic/dearqad",
           "rank": 3
         }
       ]
@@ -45,57 +45,57 @@
       "rank": 1
     },
     {
-      "path_word": "dearqad",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/dearqad",
-      "rank": 2
-    },
-    {
       "path_word": "wanwu1",
       "title": "",
       "url": "https://www.mangacopy.com/comic/wanwu1",
+      "rank": 2
+    },
+    {
+      "path_word": "dearqad",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/dearqad",
       "rank": 3
     },
     {
-      "path_word": "yijianzhanjivoundio",
+      "path_word": "nvyoudepengyou",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/yijianzhanjivoundio",
+      "url": "https://www.mangacopy.com/comic/nvyoudepengyou",
       "rank": 4
     },
     {
-      "path_word": "mmszdd",
+      "path_word": "wangzhetianxia",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/mmszdd",
+      "url": "https://www.mangacopy.com/comic/wangzhetianxia",
       "rank": 5
     },
     {
-      "path_word": "hougongkaizailihunshi",
+      "path_word": "juexingliaolajijinenzidongjinenyigonghuiwajiaodere",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/hougongkaizailihunshi",
+      "url": "https://www.mangacopy.com/comic/juexingliaolajijinenzidongjinenyigonghuiwajiaodere",
       "rank": 6
     },
     {
-      "path_word": "jymfyntr",
+      "path_word": "guichuyinxiong",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/jymfyntr",
+      "url": "https://www.mangacopy.com/comic/guichuyinxiong",
       "rank": 7
     },
     {
-      "path_word": "chaoziranwuzhuangdangdadang",
+      "path_word": "bluelock",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/chaoziranwuzhuangdangdadang",
+      "url": "https://www.mangacopy.com/comic/bluelock",
       "rank": 8
+    },
+    {
+      "path_word": "quanzhiduzheshijiao",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/quanzhiduzheshijiao",
+      "rank": 9
     },
     {
       "path_word": "xsjzmwls",
       "title": "",
       "url": "https://www.mangacopy.com/comic/xsjzmwls",
-      "rank": 9
-    },
-    {
-      "path_word": "gujiantongxueyoujiaoliuzhangaizheng",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/gujiantongxueyoujiaoliuzhangaizheng",
       "rank": 10
     }
   ]

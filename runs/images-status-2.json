@@ -1,13 +1,14 @@
 {
-  "utc": "2026-11-26T03:00:16Z",
-  "ok": 7,
-  "fail": 1,
-  "mapped": 4453,
-  "seconds": 4.1,
-  "rate": 1.7,
+  "utc": "2026-11-30T02:08:44Z",
+  "ok": 20,
+  "fail": 2,
+  "mapped": 4486,
+  "seconds": 40.4,
+  "rate": 0.5,
   "errors_sample": [
-    "https://image.anitabi.cn/user/0/bangumi/300648/points/cyitg80-1775219398169.jpg?plan=h360 :: HTTPError"
+    "https://image.anitabi.cn/user/0/bangumi/300648/points/cyitg80-1775219398169.jpg?plan=h360 :: HTTPError",
+    "https://image.anitabi.cn/user/2205/bangumi/548156/points/mhhuciz-1795957491650.webp?plan=h360 :: TimeoutError"
   ],
   "shard": "2",
-  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/45746018313"
+  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/46338926101"
 }
