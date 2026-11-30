@@ -20,6 +20,7 @@ export interface ArchivePerson {
   facts?: [label: string, value: string][]
   siteId?: number | string
   game?: [slug: string, name: string]
+  portrait?: string | null
 }
 
 const normalize = (name: string) => name.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')

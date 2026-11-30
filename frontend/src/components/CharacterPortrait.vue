@@ -9,9 +9,9 @@
 <script setup lang="ts">
 import { computed, reactive } from 'vue'
 
-const props = withDefaults(defineProps<{ image?: string; alternate?: string; fallback?: string; alt?: string; eager?: boolean }>(), { alt: '' })
+const props = withDefaults(defineProps<{ image?: string; alternate?: string; fallbacks?: string[]; alt?: string; eager?: boolean }>(), { alt: '' })
 const failed = reactive(new Set<string>())
-const src = computed(() => [props.image, props.alternate, props.fallback].find(url => url && !failed.has(url)))
+const src = computed(() => [props.image, props.alternate, ...(props.fallbacks ?? [])].find(url => url && !failed.has(url)))
 function markFailed(event: Event) {
   const url = (event.currentTarget as HTMLImageElement).getAttribute('src')
   if (url) failed.add(url)

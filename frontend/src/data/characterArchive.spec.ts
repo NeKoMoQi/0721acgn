@@ -6,6 +6,7 @@ import { createMemoryHistory, createRouter } from 'vue-router'
 import { archiveCanonicalProfile, archiveCast, archiveCharacterLocation, archiveProfile, archiveSupplement, archiveWorkLocation, searchArchiveCharacters } from '@/data/characterArchive'
 import Character from '@/view/Character/index.vue'
 import WorkCharacters from '@/components/WorkCharacters.vue'
+import { archivePortraits } from '@/data/characterPresentation'
 import { constantRoute } from '@/router/routes'
 import { getAllSearch } from '@/api/AllSearch'
 import request from '@/utils/request'
@@ -21,6 +22,16 @@ beforeAll(() => {
   })
 })
 afterAll(() => vi.unstubAllGlobals())
+
+it('prefers a registered portrait and reserves the image endpoint for fallback', () => {
+  const person = { id: 86246, name: '芙莉莲' }
+  expect(archivePortraits(person)).toEqual(['https://api.bgm.tv/v0/characters/86246/image?type=medium'])
+  expect(archivePortraits({ ...person, portrait: null })).toEqual([])
+  expect(archivePortraits({ ...person, portrait: '/pic/crt/l/b5/b6/86246_crt_L0Zmt.jpg' })).toEqual([
+    'https://lain.bgm.tv/r/400/pic/crt/l/b5/b6/86246_crt_L0Zmt.jpg',
+    'https://api.bgm.tv/v0/characters/86246/image?type=medium',
+  ])
+})
 
 it('opens an illustrated archive profile with inline prose and sources after the work links', async () => {
   await archiveProfile(89181)

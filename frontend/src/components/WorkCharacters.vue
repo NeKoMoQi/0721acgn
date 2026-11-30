@@ -4,7 +4,7 @@
     <ul>
       <li v-for="entry in visible" :key="entry.key">
         <RouterLink :to="entry.to" class="cast-card">
-          <CharacterPortrait :image="entry.image" :alternate="entry.alternate" :fallback="entry.fallback" />
+          <CharacterPortrait :image="entry.image" :alternate="entry.alternate" :fallbacks="entry.fallbacks" />
           <span>{{ entry.name }}</span>
         </RouterLink>
       </li>
@@ -20,7 +20,7 @@ import { computed, ref, shallowRef, watch } from 'vue'
 import { RouterLink } from 'vue-router'
 import CharacterPortrait from './CharacterPortrait.vue'
 import { castForWork } from '@/data/characterAssociations'
-import { archivePortrait, officialArtwork } from '@/data/characterPresentation'
+import { archivePortraits, officialArtwork } from '@/data/characterPresentation'
 import { galgameForAnimation, mediaFor } from '@/data/galgameMedia'
 import { archiveCast, archiveCharacterLocation, type ArchiveWorkType } from '@/data/characterArchive'
 import { galgameCharacterLocation } from '@/utils/searchResultLocation'
@@ -61,7 +61,7 @@ const entries = computed(() => {
     return {
       key: String(person.id), name: person.name, to: { name: 'Character', params: { id: person.id } },
       image: officialArtwork(matched?.person.id, person.id)?.image,
-      alternate: undefined, fallback: archivePortrait(matched?.person.id), role: matched?.role ?? 2,
+      alternate: undefined, fallbacks: archivePortraits(matched?.person), role: matched?.role ?? 2,
     }
   })
   const gallery = gamePeople.value.map(person => {
@@ -69,7 +69,7 @@ const entries = computed(() => {
     return {
       key: `${gameSlug.value}:${person.name}`, name: person.name, to: galgameCharacterLocation(gameSlug.value, person.name),
       image: officialArtwork(matched?.person.id)?.image, alternate: person.image,
-      fallback: archivePortrait(matched?.person.id), role: matched?.role ?? 2,
+      fallbacks: archivePortraits(matched?.person), role: matched?.role ?? 2,
     }
   })
   const more = imported.value.filter(({ person }) =>
@@ -78,7 +78,7 @@ const entries = computed(() => {
     ![person.name, person.originalName].some(name => names.has(name)))
     .map(({ person, role }) => ({
       key: `bgm-${person.id}`, name: person.name, to: archiveCharacterLocation(person),
-      image: officialArtwork(person.id, person.siteId)?.image, alternate: undefined, fallback: archivePortrait(person.id), role,
+      image: officialArtwork(person.id, person.siteId)?.image, alternate: undefined, fallbacks: archivePortraits(person), role,
     }))
   const priority = (role: number) => role === 1 ? 0 : role === 3 ? 2 : 1
   return [...earlier, ...gallery, ...more].sort((a, b) => priority(a.role) - priority(b.role))

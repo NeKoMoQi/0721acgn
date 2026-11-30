@@ -9,7 +9,7 @@
       </div>
       <article v-else-if="character" class="card" data-character>
         <header class="portrait">
-          <CharacterPortrait :image="artwork?.image" :alternate="portraitImage" :fallback="archivePortrait(archivePerson?.id, 'large')" :alt="displayName" eager />
+          <CharacterPortrait :image="artwork?.image" :alternate="portraitImage" :fallbacks="archivePortraits(archivePerson, 'large')" :alt="displayName" eager />
           <h1>{{ displayName }}</h1>
           <p v-if="originalName && originalName !== displayName" class="original-name">{{ originalName }}</p>
         </header>
@@ -86,7 +86,7 @@ import { getCharacterProfile } from '@/data/characterProfiles'
 import { editorialCharacter, workLocation, workTypeLabel, worksForCharacter } from '@/data/characterAssociations'
 import { animationWorksForGalgame, galgameCharacter } from '@/data/galgameMedia'
 import { archiveCanonicalProfile, archiveCharacterLocation, archiveProfile, archiveRoleLabel, archiveSupplement, archiveWorkLocation, archiveWorksForSiteCharacter, type ArchiveWork } from '@/data/characterArchive'
-import { archiveBiography, archivePortrait, officialArtwork, safePortrait } from '@/data/characterPresentation'
+import { archiveBiography, archivePortraits, officialArtwork, safePortrait } from '@/data/characterPresentation'
 
 interface Character {
   id: number | string

@@ -1246,5 +1246,293 @@
   "143501": {
     "image": "https://herobunko.com/wp-content/uploads/2025/11/5ed8c5017b559571b7a94e5765c6f525.png",
     "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "107087": {
+    "source": "https://chiramune.com/chara/index.html",
+    "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara01.png"
+  },
+  "107082": {
+    "source": "https://chiramune.com/chara/02.html",
+    "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara02.png"
+  },
+  "107083": {
+    "source": "https://chiramune.com/chara/03.html",
+    "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara03.png"
+  },
+  "107085": {
+    "source": "https://chiramune.com/chara/04.html",
+    "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara04.png"
+  },
+  "107084": {
+    "source": "https://chiramune.com/chara/05.html",
+    "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara05.png"
+  },
+  "114126": {
+    "source": "https://gimaiseikatsu-anime.com/chara/index.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/yuta_stand.png"
+  },
+  "114156": {
+    "source": "https://gimaiseikatsu-anime.com/chara/02.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/saki_stand.png"
+  },
+  "114159": {
+    "source": "https://gimaiseikatsu-anime.com/chara/03.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/shiori_stand.png"
+  },
+  "114157": {
+    "source": "https://gimaiseikatsu-anime.com/chara/04.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/maaya_stand.png"
+  },
+  "114158": {
+    "source": "https://gimaiseikatsu-anime.com/chara/05.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/tomokazu_stand.png"
+  },
+  "154492": {
+    "source": "https://gimaiseikatsu-anime.com/chara/06.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/taichi_stand.png"
+  },
+  "154493": {
+    "source": "https://gimaiseikatsu-anime.com/chara/07.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/akiko_stand.png"
+  },
+  "163874": {
+    "source": "https://gimaiseikatsu-anime.com/chara/08.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/kaho_stand.png"
+  },
+  "163875": {
+    "source": "https://gimaiseikatsu-anime.com/chara/09.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/keisuke_stand.png"
+  },
+  "163876": {
+    "source": "https://gimaiseikatsu-anime.com/chara/10.html",
+    "image": "https://gimaiseikatsu-anime.com/core_sys/images/main/cont/chara/eiha_stand.png"
+  },
+  "29539": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_01.png"
+  },
+  "29212": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_02.png"
+  },
+  "29543": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_03.png"
+  },
+  "29541": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_04.png"
+  },
+  "33044": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_05.png"
+  },
+  "49031": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_06.png"
+  },
+  "69603": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_07.png"
+  },
+  "31247": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_08.png"
+  },
+  "81298": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_10.png"
+  },
+  "125871": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_11.png"
+  },
+  "95932": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_14.png"
+  },
+  "165280": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_15.png"
+  },
+  "31249": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_18.png"
+  },
+  "49032": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_19.png"
+  },
+  "32358": {
+    "source": "https://danmachi.com/danmachi5/character/",
+    "image": "https://danmachi.com/danmachi5/character/images/chara_tachi_20.png"
+  },
+  "78286": {
+    "source": "https://danmachi.com/danmachi4/character/",
+    "image": "https://danmachi.com/danmachi4/character/images/chara_tachi_07.png"
+  },
+  "78287": {
+    "source": "https://danmachi.com/danmachi4/character/",
+    "image": "https://danmachi.com/danmachi4/character/images/chara_tachi_08.png"
+  },
+  "49035": {
+    "source": "https://danmachi.com/danmachi4/character/",
+    "image": "https://danmachi.com/danmachi4/character/images/chara_tachi_09.png"
+  },
+  "49043": {
+    "source": "https://danmachi.com/danmachi4/character/",
+    "image": "https://danmachi.com/danmachi4/character/images/chara_tachi_10.png"
+  },
+  "78282": {
+    "source": "https://danmachi.com/danmachi4/character/",
+    "image": "https://danmachi.com/danmachi4/character/images/chara_tachi_11.png"
+  },
+  "77777": {
+    "source": "https://danmachi.com/danmachi4/character/",
+    "image": "https://danmachi.com/danmachi4/character/images/chara_tachi_17.png"
+  },
+  "19243": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_saitama.png"
+  },
+  "19671": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_genos6.png?2"
+  },
+  "24855": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_mumen.png"
+  },
+  "19676": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_king.png?3"
+  },
+  "19679": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_tatsumaki.png"
+  },
+  "21588": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_banken.png"
+  },
+  "19677": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_fubuki.png?2"
+  },
+  "19680": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_silver2.png"
+  },
+  "21593": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_metal2.png"
+  },
+  "19701": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_prisner2.png"
+  },
+  "19681": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_atomic.png"
+  },
+  "21592": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_child.png"
+  },
+  "21591": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_zombie.png"
+  },
+  "21590": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_kudou.png"
+  },
+  "19730": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_buta.png"
+  },
+  "21589": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_kurobikari.png"
+  },
+  "19729": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_flash.png"
+  },
+  "19704": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_tanktopmaster.png"
+  },
+  "19702": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_kinzoku.png"
+  },
+  "19682": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_amaimask.png"
+  },
+  "191202": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_snek.png"
+  },
+  "36834": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_stinger.png"
+  },
+  "36827": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_iaian.png"
+  },
+  "19678": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_sonic.png"
+  },
+  "19691": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_wakuchin.png"
+  },
+  "19692": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_kanirante.png"
+  },
+  "187593": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_genus.png"
+  },
+  "19687": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_mosquito.png"
+  },
+  "19690": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_asyura.png"
+  },
+  "191210": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_hammerhead.png"
+  },
+  "19908": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_shinkaioh.png"
+  },
+  "191217": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_melzargard.png"
+  },
+  "19693": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_boros.png"
+  },
+  "19684": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_garou.png"
+  },
+  "69499": {
+    "source": "https://onepunchman-anime.net/character/",
+    "image": "https://onepunchman-anime.net/character/img/detail_suiryu.png"
+  },
+  "107086": {
+    "image": "https://chiramune.com/core_sys/images/main/cont/chara/chara06.png",
+    "source": "https://chiramune.com/chara/06.html"
   }
 }
