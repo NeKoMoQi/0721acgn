@@ -1062,5 +1062,189 @@
   "24467": {
     "image": "https://mahoyo-en.com/assets/img/chara/img_chara11.png",
     "source": "https://mahoyo-en.com/character/"
+  },
+  "102127": {
+    "image": "https://ichigoproduction.com/Season1/core_sys/images/contents/00000006/block/00000017/00000029.png?1764310241",
+    "source": "https://ichigoproduction.com/Season1/chara/index.html"
+  },
+  "102125": {
+    "image": "https://ichigoproduction.com/Season1/core_sys/images/contents/00000008/block/00000019/00000031.png?1764310241",
+    "source": "https://ichigoproduction.com/Season1/chara/aqua.html"
+  },
+  "102126": {
+    "image": "https://ichigoproduction.com/Season1/core_sys/images/contents/00000007/block/00000018/00000030.png?1764310241",
+    "source": "https://ichigoproduction.com/Season1/chara/ruby.html"
+  },
+  "102128": {
+    "image": "https://ichigoproduction.com/Season1/core_sys/images/contents/00000014/block/00000041/00000045.png?1764310243",
+    "source": "https://ichigoproduction.com/Season1/chara/kana.html"
+  },
+  "102130": {
+    "image": "https://ichigoproduction.com/Season1/core_sys/images/contents/00000022/block/00000062/00000062.png?1764310245",
+    "source": "https://ichigoproduction.com/Season1/chara/akane.html"
+  },
+  "102129": {
+    "image": "https://ichigoproduction.com/Season1/core_sys/images/contents/00000021/block/00000061/00000061.png?1764310244",
+    "source": "https://ichigoproduction.com/Season1/chara/memcho.html"
+  },
+  "102146": {
+    "image": "https://ichigoproduction.com/Season2/core_sys/images/contents/00000009/block/00000024/00000038.png?1764310289",
+    "source": "https://ichigoproduction.com/Season2/chara/himekawa.html"
+  },
+  "102135": {
+    "image": "https://ichigoproduction.com/Season2/core_sys/images/contents/00000010/block/00000022/00000036.png?1764310289",
+    "source": "https://ichigoproduction.com/Season2/chara/narushima.html"
+  },
+  "102147": {
+    "image": "https://ichigoproduction.com/Season2/core_sys/images/contents/00000011/block/00000023/00000037.png?1764310289",
+    "source": "https://ichigoproduction.com/Season2/chara/kamoshida.html"
+  },
+  "61403": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_futa.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "site:fuutarou": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_futa.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "68009": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_rai.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "61404": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_ichi.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "site:ichika": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_ichi.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "61405": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_nino.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "site:nino": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_nino.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "61406": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_miku.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "site:134": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_miku.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "61407": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_yotsu.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "site:yotsuba": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_yotsu.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "61408": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_itsu.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "site:135": {
+    "image": "https://5hanayome.mages.co.jp/1st/assets/images/character/img_itsu.png",
+    "source": "https://5hanayome.mages.co.jp/1st/character/index.html"
+  },
+  "92008": {
+    "image": "https://anime-86.com/assets/img/character/chara_01-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92010": {
+    "image": "https://anime-86.com/assets/img/character/chara_01-3.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92011": {
+    "image": "https://anime-86.com/assets/img/character/chara_01-4.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92012": {
+    "image": "https://anime-86.com/assets/img/character/chara_02-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92013": {
+    "image": "https://anime-86.com/assets/img/character/chara_03-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92004": {
+    "image": "https://anime-86.com/assets/img/character/chara_04-1.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92009": {
+    "image": "https://anime-86.com/assets/img/character/chara_04-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92014": {
+    "image": "https://anime-86.com/assets/img/character/chara_04-3.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92015": {
+    "image": "https://anime-86.com/assets/img/character/chara_04-4.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92005": {
+    "image": "https://anime-86.com/assets/img/character/chara_05-1.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92016": {
+    "image": "https://anime-86.com/assets/img/character/chara_06-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92017": {
+    "image": "https://anime-86.com/assets/img/character/chara_other01-1.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92018": {
+    "image": "https://anime-86.com/assets/img/character/chara_other01-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92019": {
+    "image": "https://anime-86.com/assets/img/character/chara_other02-1.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "92020": {
+    "image": "https://anime-86.com/assets/img/character/chara_other02-2.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "95807": {
+    "image": "https://anime-86.com/assets/img/character/chara_other03-1.png",
+    "source": "https://anime-86.com/character/first-half/"
+  },
+  "61332": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/9a1bf3f3431865151dad518199cd12c8.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "site:gyokuyou": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/9a1bf3f3431865151dad518199cd12c8.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "138910": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/5a4267751cdca0cd3081b7055590a78d.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "138911": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/92dea3814073ce18f9bf3f680d45ceb7.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "138912": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/56c21d3b35aa69479c06fb0627dda9ef.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "143345": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/4d9e3a634887a7620779f4cd02b45b1a.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "143346": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/c0aa534e507b18696f4113540ce61268.png",
+    "source": "https://herobunko.com/special/kusuriya/"
+  },
+  "143501": {
+    "image": "https://herobunko.com/wp-content/uploads/2025/11/5ed8c5017b559571b7a94e5765c6f525.png",
+    "source": "https://herobunko.com/special/kusuriya/"
   }
 }
