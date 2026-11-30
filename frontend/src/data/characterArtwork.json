@@ -1670,5 +1670,169 @@
   "127056": {
     "source": "https://tv.bluelock-pr.com/tv2nd/character/",
     "image": "https://tv.bluelock-pr.com/tv2nd/wp-content/themes/bluelock-tv2nd-theme/_assets/images/char/detail/webp/shidou2.webp?202406"
+  },
+  "23424": {
+    "source": "https://ngnl.jp/tv/character/index.html",
+    "image": "https://ngnl.jp/tv/images/img-character-sora.png"
+  },
+  "23425": {
+    "source": "https://ngnl.jp/tv/character/chara02.html",
+    "image": "https://ngnl.jp/tv/images/img-character-siro.png"
+  },
+  "23426": {
+    "source": "https://ngnl.jp/tv/character/chara03.html",
+    "image": "https://ngnl.jp/tv/images/img-character-steph.png"
+  },
+  "23427": {
+    "source": "https://ngnl.jp/tv/character/chara04.html",
+    "image": "https://ngnl.jp/tv/images/img-character-jibril.png"
+  },
+  "24317": {
+    "source": "https://ngnl.jp/tv/character/chara07.html",
+    "image": "https://ngnl.jp/tv/images/img-character-izuna.png"
+  },
+  "52875": {
+    "source": "https://ngnl.jp/character/riku/",
+    "image": "https://ngnl.jp/common/images/pc/character/riku/img_riku.png"
+  },
+  "52876": {
+    "source": "https://ngnl.jp/character/shuvi/",
+    "image": "https://ngnl.jp/common/images/pc/character/shuvi/img_shuvi.png"
+  },
+  "52877": {
+    "source": "https://ngnl.jp/character/corone/",
+    "image": "https://ngnl.jp/common/images/pc/character/corone/img_corone.png"
+  },
+  "1033": {
+    "source": "https://www.spike-chunsoft.com/428/",
+    "image": "https://www.spike-chunsoft.com/428/img/char/c4.png"
+  },
+  "1831": {
+    "source": "https://www.spike-chunsoft.com/428/",
+    "image": "https://www.spike-chunsoft.com/428/img/char/c3.png"
+  },
+  "1832": {
+    "source": "https://www.spike-chunsoft.com/428/",
+    "image": "https://www.spike-chunsoft.com/428/img/char/c2.png"
+  },
+  "1833": {
+    "source": "https://www.spike-chunsoft.com/428/",
+    "image": "https://www.spike-chunsoft.com/428/img/char/c5.png"
+  },
+  "1835": {
+    "source": "https://www.spike-chunsoft.com/428/",
+    "image": "https://www.spike-chunsoft.com/428/img/char/c7.png"
+  },
+  "1836": {
+    "source": "https://www.spike-chunsoft.com/428/",
+    "image": "https://www.spike-chunsoft.com/428/img/char/c1.png"
+  },
+  "2427": {
+    "source": "https://07th-expansion.net/hig_gensaku",
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/mio1.png"
+  },
+  "2820": {
+    "source": "https://07th-expansion.net/hig_gensaku",
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/mae1.png"
+  },
+  "3182": {
+    "source": "https://07th-expansion.net/hig_gensaku",
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/ren1.png"
+  },
+  "3186": {
+    "source": "https://07th-expansion.net/hig_gensaku",
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/sio1-1.png"
+  },
+  "3187": {
+    "source": "https://07th-expansion.net/hig_gensaku",
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/rik1.png"
+  },
+  "3188": {
+    "source": "https://07th-expansion.net/hig_gensaku",
+    "image": "https://07th-expansion.net/wp-content/uploads/2018/03/sat1.png"
+  },
+  "101773": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c30.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "114055": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c31.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "56964": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/mc01.png",
+    "source": "https://arifureta.com/character"
+  },
+  "56965": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/mc02.png",
+    "source": "https://arifureta.com/character"
+  },
+  "56966": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/mc03.png",
+    "source": "https://arifureta.com/character"
+  },
+  "56967": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/mc04.png",
+    "source": "https://arifureta.com/character"
+  },
+  "56968": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/mc05.png",
+    "source": "https://arifureta.com/character"
+  },
+  "56969": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/mc06.png",
+    "source": "https://arifureta.com/character"
+  },
+  "71892": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c_hatakeyama.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71893": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c7b.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71894": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c12b.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71895": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c8b.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71896": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c9b.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71897": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c10b.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71898": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c15b.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71899": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c16.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71900": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c17.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71901": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c18.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71902": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c19-2.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71903": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c11.jpg",
+    "source": "https://arifureta.com/character"
+  },
+  "71904": {
+    "image": "https://arifureta.com/wp3/wp-content/themes/arifure3/img/character/c14.jpg",
+    "source": "https://arifureta.com/character"
   }
 }
