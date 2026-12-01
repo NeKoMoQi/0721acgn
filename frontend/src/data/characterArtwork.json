@@ -2402,5 +2402,173 @@
   "41520": {
     "source": "https://p5a.jp/character/",
     "image": "https://p5a.jp/assets/img/character/stand_haru.png"
+  },
+  "25030": {
+    "image": "https://youngjump.jp/kingdom/character/images/shin/09.jpg",
+    "source": "https://youngjump.jp/kingdom/character/"
+  },
+  "25031": {
+    "image": "https://youngjump.jp/kingdom/character/images/shin/01.jpg",
+    "source": "https://youngjump.jp/kingdom/character/"
+  },
+  "25032": {
+    "image": "https://youngjump.jp/kingdom/character/images/shin/10.jpg",
+    "source": "https://youngjump.jp/kingdom/character/"
+  },
+  "25033": {
+    "image": "https://youngjump.jp/kingdom/character/images/shin/11.jpg",
+    "source": "https://youngjump.jp/kingdom/character/"
+  },
+  "70887": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara01.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand01_new.png"
+  },
+  "site:hanako": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara01.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand01_new.png"
+  },
+  "70888": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara02.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand02_new.png"
+  },
+  "site:nene": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara02.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand02_new.png"
+  },
+  "72947": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara03.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand03_new.png"
+  },
+  "site:kou": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara03.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand03_new.png"
+  },
+  "73845": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara05.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand06.png"
+  },
+  "73846": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara06.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand05.png"
+  },
+  "74472": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara07.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand07.png"
+  },
+  "74473": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara08.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand08.png"
+  },
+  "74922": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara04.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand04_new.png"
+  },
+  "74923": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara09.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand09.png"
+  },
+  "75804": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara10.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand10.png"
+  },
+  "75805": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara11.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand11.png"
+  },
+  "site:mitsuba": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara11.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand11.png"
+  },
+  "75806": {
+    "source": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/chara12.html",
+    "image": "https://www.tbs.co.jp/anime/hanakokun/1st/chara/img/chara_stand12.png"
+  },
+  "87623": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic01.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "87624": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic02.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "site:360": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic02.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "87625": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic03.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "87626": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic04.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "87627": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic05.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97882": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic06.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97883": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic07.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97884": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic08.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97885": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic09.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97886": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic10.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97887": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic11.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97888": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic12.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97890": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic13.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97892": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic14.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "97894": {
+    "image": "https://seireigensouki.com/1st/wp-content/themes/seirei_honban/assets/img/page/chara-pic15.png",
+    "source": "https://seireigensouki.com/1st/chara/"
+  },
+  "62966": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara01.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#226540"
+  },
+  "19452": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/01/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/"
+  },
+  "62967": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara02.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#226541"
+  },
+  "19453": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/02/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/02.php"
+  },
+  "62968": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara03.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#226542"
+  },
+  "19454": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/03/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/03.php"
   }
 }
