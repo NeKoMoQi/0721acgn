@@ -2570,5 +2570,117 @@
   "19454": {
     "image": "https://www.cs.furyu.jp/soma/images/character/03/img01.png",
     "source": "https://www.cs.furyu.jp/soma/character/03.php"
+  },
+  "62972": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara04.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#226543"
+  },
+  "62973": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara05.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#226544"
+  },
+  "62971": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara06.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#226545"
+  },
+  "62969": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara07.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#227052"
+  },
+  "62978": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara08.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#227053"
+  },
+  "62980": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara09.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#227054"
+  },
+  "62983": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara10.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#227055"
+  },
+  "100261": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara11.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228812"
+  },
+  "100262": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara12.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228813"
+  },
+  "100265": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara13.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228814"
+  },
+  "63001": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara14.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228815"
+  },
+  "62988": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara15.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228816"
+  },
+  "62987": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara16.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228817"
+  },
+  "62989": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara17.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228820"
+  },
+  "62986": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara18.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228818"
+  },
+  "62990": {
+    "image": "https://www.tv-tokyo.co.jp/anime/komisan/images/chara/chara19.png",
+    "source": "https://www.tv-tokyo.co.jp/anime/komisan/chara/#228819"
+  },
+  "20107": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/04/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/04.php"
+  },
+  "20106": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/05/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/05.php"
+  },
+  "27051": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/06/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/06.php"
+  },
+  "29657": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/07/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/07.php"
+  },
+  "29658": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/08/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/08.php"
+  },
+  "19947": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/09/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/09.php"
+  },
+  "20105": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/10/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/10.php"
+  },
+  "20104": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/11/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/11.php"
+  },
+  "19948": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/13/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/13.php"
+  },
+  "20115": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/14/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/14.php"
+  },
+  "19946": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/15/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/15.php"
+  },
+  "20114": {
+    "image": "https://www.cs.furyu.jp/soma/images/character/16/img01.png",
+    "source": "https://www.cs.furyu.jp/soma/character/16.php"
   }
 }

@@ -147,10 +147,13 @@ def generate(archive, site, translation):
     overrides = load(BASE / "scripts/character-archive-overrides.json")
     audited = {(work["type"], str(work["id"])): work["title"] for work in site}
     verified = defaultdict(list)
-    for key, (title, subject_id) in overrides.items():
+    cast_additions = {}
+    for key, (title, subject_id, *extra) in overrides.items():
         kind, id = key.split(":", 1)
         if audited.get((kind, id)) == title:
             verified[subject_id].append((kind, id))
+            if extra:
+                cast_additions[kind, id] = (subject_id, extra[0])
     candidates = defaultdict(dict)
     for subject in rows(archive, "subject"):
         kind = work_kind(subject)
@@ -195,6 +198,11 @@ def generate(archive, site, translation):
         for char_id in sorted(common, key=lambda i: (*roles[ids[0]][i], i)):
             cast_types = {roles[i][char_id][0] for i in ids}
             cast.append([char_id, cast_types.pop() if len(cast_types) == 1 else 0])
+        # Publisher-confirmed appearances can fill gaps in the selected subject roster.
+        if key in cast_additions:
+            subject_id, additions = cast_additions[key]
+            if ids == [subject_id]:
+                cast.extend([char_id, role] for char_id, role in additions if char_id not in common)
         output_works.append({**{k: work[k] for k in ("type", "id", "title")}, "cast": cast, "sources": ids})
 
     character_ids = {c[0] for work in output_works for c in work["cast"]}
