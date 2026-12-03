@@ -2682,5 +2682,241 @@
   "20114": {
     "image": "https://www.cs.furyu.jp/soma/images/character/16/img01.png",
     "source": "https://www.cs.furyu.jp/soma/character/16.php"
+  },
+  "996": {
+    "image": "https://www.tbs.co.jp/anime/kanon/04chara/images/yuichi-all.gif",
+    "source": "https://www.tbs.co.jp/anime/kanon/04chara/yuichi.html"
+  },
+  "2629": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img11b.png",
+    "source": "https://toaru-project.com/index_3/chara/index.html"
+  },
+  "3498": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img10b.png",
+    "source": "https://toaru-project.com/index_3/chara/touma.html"
+  },
+  "3575": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img12b.png",
+    "source": "https://toaru-project.com/index_3/chara/mikoto.html"
+  },
+  "3576": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img19b.png",
+    "source": "https://toaru-project.com/index_3/chara/shiraikuroko.html"
+  },
+  "3577": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img24b.png",
+    "source": "https://toaru-project.com/index_3/chara/himegamiaisa.html"
+  },
+  "3578": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img22b.png",
+    "source": "https://toaru-project.com/index_3/chara/tsukuyomikomoe.html"
+  },
+  "6942": {
+    "image": "https://www.tbs.co.jp/anime/kanon/04chara/images/kazuya-all.jpg",
+    "source": "https://www.tbs.co.jp/anime/kanon/04chara/kazuya.html"
+  },
+  "8492": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img20b.png",
+    "source": "https://toaru-project.com/index_3/chara/uiharukazari.html"
+  },
+  "10290": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img25b.png",
+    "source": "https://toaru-project.com/index_3/chara/yomikawaaiho.html"
+  },
+  "10639": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img13b.png",
+    "source": "https://toaru-project.com/index_3/chara/accelerator.html"
+  },
+  "11427": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img67b.png",
+    "source": "https://toaru-project.com/index_3/chara/kanzakikaori.html"
+  },
+  "12144": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img35b.png",
+    "source": "https://toaru-project.com/index_3/chara/musujimeawaki.html"
+  },
+  "12469": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img18b.png",
+    "source": "https://toaru-project.com/index_3/chara/last-order.html"
+  },
+  "13001": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img29b.png",
+    "source": "https://toaru-project.com/index_3/chara/aleistercrowley.html"
+  },
+  "14820": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img69b.png",
+    "source": "https://toaru-project.com/index_3/chara/itsuwa.html"
+  },
+  "19072": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img53b.png",
+    "source": "https://toaru-project.com/index_3/chara/stiylmagnus.html"
+  },
+  "19073": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img33b.png",
+    "source": "https://toaru-project.com/index_3/chara/tsuchimikadomotoharu.html"
+  },
+  "19079": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img21b.png",
+    "source": "https://toaru-project.com/index_3/chara/tsuchimikadomaika.html"
+  },
+  "20134": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img38b.png",
+    "source": "https://toaru-project.com/index_3/chara/frendaseivelun.html"
+  },
+  "20251": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img36b.png",
+    "source": "https://toaru-project.com/index_3/chara/muginoshizuri.html"
+  },
+  "20252": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img14b.png",
+    "source": "https://toaru-project.com/index_3/chara/shiage.html"
+  },
+  "20254": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img39b.png",
+    "source": "https://toaru-project.com/index_3/chara/takitsuborikou.html"
+  },
+  "20318": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img40b.png",
+    "source": "https://toaru-project.com/index_3/chara/kakineteitoku.html"
+  },
+  "20319": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img37b.png",
+    "source": "https://toaru-project.com/index_3/chara/kinuhatasaiai.html"
+  },
+  "20320": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img62b.png",
+    "source": "https://toaru-project.com/index_3/chara/fiamma.html"
+  },
+  "20322": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img132b.png",
+    "source": "https://toaru-project.com/index_3/chara/ollerus.html"
+  },
+  "20324": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img129b.png",
+    "source": "https://toaru-project.com/index_3/chara/leiviniabirdway.html"
+  },
+  "20525": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img56b.png",
+    "source": "https://toaru-project.com/index_3/chara/orianathomason.html"
+  },
+  "20527": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img28b.png",
+    "source": "https://toaru-project.com/index_3/chara/kazakirihyouka.html"
+  },
+  "20639": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img59b.png",
+    "source": "https://toaru-project.com/index_3/chara/vento.html"
+  },
+  "20640": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img61b.png",
+    "source": "https://toaru-project.com/index_3/chara/acqua.html"
+  },
+  "20641": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img60b.png",
+    "source": "https://toaru-project.com/index_3/chara/terra.html"
+  },
+  "20644": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img63b.png",
+    "source": "https://toaru-project.com/index_3/chara/orsolaaquinas.html"
+  },
+  "20656": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img54b.png",
+    "source": "https://toaru-project.com/index_3/chara/sherrycromwell.html"
+  },
+  "20657": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img86b.png",
+    "source": "https://toaru-project.com/index_3/chara/sashacroitsef.html"
+  },
+  "20706": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img80b.png",
+    "source": "https://toaru-project.com/index_3/chara/knightleader.html"
+  },
+  "20707": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img76b.png",
+    "source": "https://toaru-project.com/index_3/chara/elizard.html"
+  },
+  "20708": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img78b.png",
+    "source": "https://toaru-project.com/index_3/chara/carrisa.html"
+  },
+  "20709": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img79b.png",
+    "source": "https://toaru-project.com/index_3/chara/vilian.html"
+  },
+  "20710": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img77b.png",
+    "source": "https://toaru-project.com/index_3/chara/rimeea.html"
+  },
+  "20711": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img83b.png",
+    "source": "https://toaru-project.com/index_3/chara/lessar.html"
+  },
+  "20885": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img30b.png",
+    "source": "https://toaru-project.com/index_3/chara/aiwass.html"
+  },
+  "21098": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img90b.png",
+    "source": "https://toaru-project.com/index_3/chara/pierceaogami.html"
+  },
+  "21100": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img130b.png",
+    "source": "https://toaru-project.com/index_3/chara/thefemmefatale.html"
+  },
+  "21102": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img82b.png",
+    "source": "https://toaru-project.com/index_3/chara/bayloupe.html"
+  },
+  "21103": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img84b.png",
+    "source": "https://toaru-project.com/index_3/chara/floris.html"
+  },
+  "21104": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img85b.png",
+    "source": "https://toaru-project.com/index_3/chara/lancis.html"
+  },
+  "21582": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img52b.png",
+    "source": "https://toaru-project.com/index_3/chara/laurastuart.html"
+  },
+  "21607": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img17b.png",
+    "source": "https://toaru-project.com/index_3/chara/sisters.html"
+  },
+  "35183": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img23b.png",
+    "source": "https://toaru-project.com/index_3/chara/fukiyoseseiri.html"
+  },
+  "66606": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img64b.png",
+    "source": "https://toaru-project.com/index_3/chara/agnesesanctis.html"
+  },
+  "66607": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img26b.png",
+    "source": "https://toaru-project.com/index_3/chara/yoshikawakikyou.html"
+  },
+  "66611": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img66b.png",
+    "source": "https://toaru-project.com/index_3/chara/angelene.html"
+  },
+  "66965": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img43b.png",
+    "source": "https://toaru-project.com/index_3/chara/yoboubanka.html"
+  },
+  "66971": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img49b.png",
+    "source": "https://toaru-project.com/index_3/chara/xochitl.html"
+  },
+  "66972": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img50b.png",
+    "source": "https://toaru-project.com/index_3/chara/babayoshio.html"
+  },
+  "66973": {
+    "image": "https://toaru-project.com/index_3/core_sys/images/main/chara/chara_img51b.png",
+    "source": "https://toaru-project.com/index_3/chara/saraku.html"
+  },
+  "109870": {
+    "image": "https://www.tbs.co.jp/anime/kanon/04chara/images/piro-all.jpg",
+    "source": "https://www.tbs.co.jp/anime/kanon/04chara/piro.html"
   }
 }
