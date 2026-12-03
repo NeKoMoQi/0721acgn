@@ -3062,5 +3062,245 @@
   "156549": {
     "image": "https://bocchan-anime.com/core_sys/images/contents/00000092/base/001.png?1752035454",
     "source": "https://bocchan-anime.com/chara/liz.html"
+  },
+  "57306": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_nezuko.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "site:nezuko": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_nezuko.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57307": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_zennitsu.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "site:zenitsu": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_zennitsu.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57308": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_inosuke.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "site:121": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_inosuke.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57309": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_giyu.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "site:47": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_giyu.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57310": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_shinobu.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57312": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_kanawo.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57314": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_kagaya.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57315": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_mitsuri.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57316": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_himejima.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57317": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_muichiro.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57318": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_iguro.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57319": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_sanemi.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57324": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_tamayo.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "57325": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_yushiro.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "69520": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_crow1.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "73336": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail1.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "73337": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail2.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "73338": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail3.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "74243": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail7.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "78165": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail4.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "78166": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail5.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "78167": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail6.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "85935": {
+    "image": "https://jujutsukaisen.jp/images/chara_category3/chara_detail1.png",
+    "source": "https://jujutsukaisen.jp/character/category3.php"
+  },
+  "85955": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail11.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "85956": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail9.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "85957": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail10.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "85958": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail1.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "85959": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail4.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "85960": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail5.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "85961": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail9.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "85963": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail3.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "85964": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail4.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "85965": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail5.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "85967": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail2.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "87197": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail13.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "88003": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail22.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "88873": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail3.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "88874": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail6.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "88875": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail8.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "88876": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail2.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "91916": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_murata.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
+  },
+  "99920": {
+    "image": "https://jujutsukaisen.jp/images/chara_category3/chara_detail3.png",
+    "source": "https://jujutsukaisen.jp/character/category3.php"
+  },
+  "99923": {
+    "image": "https://jujutsukaisen.jp/images/chara_category3/chara_detail6.png",
+    "source": "https://jujutsukaisen.jp/character/category3.php"
+  },
+  "99924": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail9.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "99925": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail12.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "99928": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail6.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "99932": {
+    "image": "https://jujutsukaisen.jp/images/chara_category3/chara_detail5.png",
+    "source": "https://jujutsukaisen.jp/character/category3.php"
+  },
+  "116715": {
+    "image": "https://jujutsukaisen.jp/images/chara_category3/chara_detail2.png",
+    "source": "https://jujutsukaisen.jp/character/category3.php"
+  },
+  "116718": {
+    "image": "https://jujutsukaisen.jp/images/chara_category1/chara_detail8.png",
+    "source": "https://jujutsukaisen.jp/character/shibuyajihen.php"
+  },
+  "119958": {
+    "image": "https://jujutsukaisen.jp/images/chara_category2/chara_detail10.png",
+    "source": "https://jujutsukaisen.jp/character/category2.php"
+  },
+  "119982": {
+    "image": "https://jujutsukaisen.jp/images/chara_category3/chara_detail4.png",
+    "source": "https://jujutsukaisen.jp/character/category3.php"
+  },
+  "119985": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail17.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "119987": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail18.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "138214": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail15.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "139079": {
+    "image": "https://jujutsukaisen.jp/images/chara_category4/chara_detail19.png",
+    "source": "https://jujutsukaisen.jp/character/category4.php"
+  },
+  "157559": {
+    "image": "https://kimetsu.com/anime/hashirageikohen/assets/img/chara/img_chara_amane.jpg",
+    "source": "https://kimetsu.com/anime/hashirageikohen/character/"
   }
 }
