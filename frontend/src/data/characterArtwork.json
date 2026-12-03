@@ -3686,5 +3686,457 @@
   "30040": {
     "image": "https://saenai-movie.com/shared/img/character/c07_main.png",
     "source": "https://saenai-movie.com/character/iori_hashima/"
+  },
+  "7908": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/greatsage/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/greatsage"
+  },
+  "33119": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/rimuru/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/rimuru"
+  },
+  "63520": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/veldora/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/veldora"
+  },
+  "63521": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/shizu/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/shizu"
+  },
+  "63814": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/benimaru/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/benimaru"
+  },
+  "63815": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/shuna/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/shuna"
+  },
+  "63816": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/shion/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/shion"
+  },
+  "63817": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/soei/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/soei"
+  },
+  "63818": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/hakuro/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/hakuro"
+  },
+  "63819": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/milim/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/milim"
+  },
+  "65042": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kurobe/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kurobe"
+  },
+  "65043": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/ranga/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/ranga"
+  },
+  "65860": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/rigurd/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/rigurd"
+  },
+  "65861": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/rigur/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/rigur"
+  },
+  "65862": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gobta/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gobta"
+  },
+  "65863": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kaijin/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kaijin"
+  },
+  "65864": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/treyni/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/treyni"
+  },
+  "66223": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/guy/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/guy"
+  },
+  "66224": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/raine/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/raine"
+  },
+  "66225": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/mizeri/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/mizeri"
+  },
+  "66226": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/ramiris/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/ramiris"
+  },
+  "66227": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/hinata/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/hinata"
+  },
+  "66228": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/luminus/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/luminus"
+  },
+  "66230": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/geld/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/geld"
+  },
+  "66282": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/mjollmile/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/mjollmile"
+  },
+  "66283": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/soka/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/soka"
+  },
+  "66285": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/vesta/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/vesta"
+  },
+  "66286": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/carrion/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/carrion"
+  },
+  "66287": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/frey/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/frey"
+  },
+  "66288": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/clayman/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/clayman"
+  },
+  "66289": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gazel/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gazel"
+  },
+  "66290": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/beretta/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/beretta"
+  },
+  "66291": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kenya/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kenya"
+  },
+  "66292": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/ryota/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/ryota"
+  },
+  "66293": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/alice/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/alice"
+  },
+  "66294": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gail/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gail"
+  },
+  "66295": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/chloe/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/chloe"
+  },
+  "66369": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/eren/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/eren"
+  },
+  "66370": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gido/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gido"
+  },
+  "66371": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kaval/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kaval"
+  },
+  "66372": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/fuze/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/fuze"
+  },
+  "66373": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/veryard/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/veryard"
+  },
+  "66395": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/leon/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/leon"
+  },
+  "66396": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/deeno/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/deeno"
+  },
+  "66397": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/daggrull/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/daggrull"
+  },
+  "66398": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/yuuki/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/yuuki"
+  },
+  "66399": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kagali/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kagali"
+  },
+  "66430": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/adalmann/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/adalmann"
+  },
+  "66432": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/nine-head/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/nine-head"
+  },
+  "66529": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/youm/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/youm"
+  },
+  "66530": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/masayuki/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/masayuki"
+  },
+  "66902": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/laplace/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/laplace"
+  },
+  "71477": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_01.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "71478": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_03.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "71479": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_02.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "87546": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_07.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "87547": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_04.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "87548": {
+    "image": "https://spy-family.net/tvseries/assets/img/top/chara_becky.png",
+    "source": "https://spy-family.net/tvseries/#character"
+  },
+  "87549": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_06.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "87550": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_12.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "87551": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_05.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "87699": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kyoya/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kyoya"
+  },
+  "87700": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/shogo/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/shogo"
+  },
+  "87701": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kirara/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kirara"
+  },
+  "87702": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/albis/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/albis"
+  },
+  "87703": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/suphia/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/suphia"
+  },
+  "87704": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/grucius/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/grucius"
+  },
+  "87705": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/mjurran/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/mjurran"
+  },
+  "91047": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/footman/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/footman"
+  },
+  "91048": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/tear/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/tear"
+  },
+  "99626": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/raphael/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/raphael"
+  },
+  "108044": {
+    "image": "https://spy-family.net/tvseries/assets/img/top/chara_sylvia.png",
+    "source": "https://spy-family.net/tvseries/#character"
+  },
+  "110429": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_09.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "110430": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_10.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "116393": {
+    "image": "https://operation-diary.bn-ent.net/images/character/img_chara_11.png",
+    "source": "https://operation-diary.bn-ent.net/character/"
+  },
+  "152721": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/damrada/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/damrada"
+  },
+  "152722": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/granville/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/granville"
+  },
+  "152723": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/maribel/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/maribel"
+  },
+  "152724": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/renard/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/renard"
+  },
+  "152725": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/arnaud/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/arnaud"
+  },
+  "152726": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/bacchus/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/bacchus"
+  },
+  "152727": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/ritus/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/ritus"
+  },
+  "152728": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/garde/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/garde"
+  },
+  "152729": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/fritz/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/fritz"
+  },
+  "152730": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/saare/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/saare"
+  },
+  "152731": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/glenda/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/glenda"
+  },
+  "155018": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/charys/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/charys"
+  },
+  "155204": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/louis/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/louis"
+  },
+  "157790": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gobwa/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gobwa"
+  },
+  "166183": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/elmesia/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/elmesia"
+  },
+  "166185": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kaoru_yoshida/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kaoru_yoshida"
+  },
+  "166190": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gobuemon/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gobuemon"
+  },
+  "166191": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/momiji/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/momiji"
+  },
+  "166192": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/kaede/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/kaede"
+  },
+  "166193": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/bernie/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/bernie"
+  },
+  "166194": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/jiwu/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/jiwu"
+  },
+  "166196": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/edgar/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/edgar"
+  },
+  "166199": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gaiye/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gaiye"
+  },
+  "166201": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/jinrai/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/jinrai"
+  },
+  "223777": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/ifrit/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/ifrit"
+  },
+  "223778": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/erald/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/erald"
+  },
+  "223779": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/yamza/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/yamza"
+  },
+  "223780": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/middray/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/middray"
+  },
+  "223781": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/hermes/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/hermes"
+  },
+  "223782": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/ayn/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/ayn"
+  },
+  "223783": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/johann_rostia/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/johann_rostia"
+  },
+  "223784": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/count_gaban/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/count_gaban"
+  },
+  "223786": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/girard/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/girard"
+  },
+  "223789": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/eva/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/eva"
+  },
+  "223832": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gaia/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gaia"
+  },
+  "223834": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/venom/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/venom"
+  },
+  "223837": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/misha/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/misha"
+  },
+  "223838": {
+    "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gunther/character-image.png?v=6",
+    "source": "https://www.ten-sura.com/character/gunther"
   }
 }
