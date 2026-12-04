@@ -6,7 +6,7 @@ import { createMemoryHistory, createRouter } from 'vue-router'
 import { archiveCanonicalProfile, archiveCast, archiveCharacterLocation, archiveProfile, archiveSupplement, archiveWorkLocation, searchArchiveCharacters } from '@/data/characterArchive'
 import Character from '@/view/Character/index.vue'
 import WorkCharacters from '@/components/WorkCharacters.vue'
-import { archivePortraits } from '@/data/characterPresentation'
+import * as characterPresentation from '@/data/characterPresentation'
 import { constantRoute } from '@/router/routes'
 import { getAllSearch } from '@/api/AllSearch'
 import request from '@/utils/request'
@@ -25,9 +25,9 @@ afterAll(() => vi.unstubAllGlobals())
 
 it('prefers a registered portrait and reserves the image endpoint for fallback', () => {
   const person = { id: 86246, name: '芙莉莲' }
-  expect(archivePortraits(person)).toEqual(['https://api.bgm.tv/v0/characters/86246/image?type=medium'])
-  expect(archivePortraits({ ...person, portrait: null })).toEqual([])
-  expect(archivePortraits({ ...person, portrait: '/pic/crt/l/b5/b6/86246_crt_L0Zmt.jpg' })).toEqual([
+  expect(characterPresentation.archivePortraits(person)).toEqual(['https://api.bgm.tv/v0/characters/86246/image?type=medium'])
+  expect(characterPresentation.archivePortraits({ ...person, portrait: null })).toEqual([])
+  expect(characterPresentation.archivePortraits({ ...person, portrait: '/pic/crt/l/b5/b6/86246_crt_L0Zmt.jpg' })).toEqual([
     'https://lain.bgm.tv/r/400/pic/crt/l/b5/b6/86246_crt_L0Zmt.jpg',
     'https://api.bgm.tv/v0/characters/86246/image?type=medium',
   ])
@@ -56,6 +56,7 @@ it('shows the archive introduction on the site with contributor and license attr
   const paragraphs = (await archiveSupplement(99541))?.paragraphs
   const router = createRouter({ history: createMemoryHistory(), routes: constantRoute })
   await router.push('/character/bgm-99541')
+  const biography = vi.spyOn(characterPresentation, 'archiveBiography').mockReturnValue(undefined)
   const view = mount(Character, { global: { plugins: [router] } })
   try {
     await flushPromises()
@@ -66,6 +67,7 @@ it('shows the archive introduction on the site with contributor and license attr
     expect((await archiveSupplement(86246))?.paragraphs).toBeUndefined()
   } finally {
     view.unmount()
+    biography.mockRestore()
   }
 })
 
