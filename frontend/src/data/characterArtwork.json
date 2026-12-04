@@ -5290,5 +5290,85 @@
   "204324": {
     "image": "https://frieren-anime.jp/wp-content/uploads/2026/03/chara38_full1.png",
     "source": "https://frieren-anime.jp/character/chara_group2/2-17/"
+  },
+  "29457": {
+    "image": "https://tv.anime-eupho.com/img/character/asuka.png",
+    "source": "https://tv.anime-eupho.com/character/#/asuka"
+  },
+  "site:asuka": {
+    "image": "https://tv.anime-eupho.com/img/character/asuka.png",
+    "source": "https://tv.anime-eupho.com/character/#/asuka"
+  },
+  "29458": {
+    "image": "https://tv.anime-eupho.com/img/character/haruka.png",
+    "source": "https://tv.anime-eupho.com/character/#/haruka"
+  },
+  "29459": {
+    "image": "https://tv.anime-eupho.com/img/character/kaori.png",
+    "source": "https://tv.anime-eupho.com/character/#/kaori"
+  },
+  "29461": {
+    "image": "https://tv.anime-eupho.com/img/character/taki.png",
+    "source": "https://tv.anime-eupho.com/character/#/taki"
+  },
+  "site:taki": {
+    "image": "https://tv.anime-eupho.com/img/character/taki.png",
+    "source": "https://tv.anime-eupho.com/character/#/taki"
+  },
+  "31827": {
+    "image": "https://tv.anime-eupho.com/img/character/takuya.png",
+    "source": "https://tv.anime-eupho.com/character/#/takuya"
+  },
+  "31828": {
+    "image": "https://tv.anime-eupho.com/img/character/riko.png",
+    "source": "https://tv.anime-eupho.com/character/#/riko"
+  },
+  "31829": {
+    "image": "https://tv.anime-eupho.com/img/character/natsuki.png",
+    "source": "https://tv.anime-eupho.com/character/#/natsuki"
+  },
+  "site:natsuki": {
+    "image": "https://tv.anime-eupho.com/img/character/natsuki.png",
+    "source": "https://tv.anime-eupho.com/character/#/natsuki"
+  },
+  "31830": {
+    "image": "https://tv.anime-eupho.com/img/character/yuuko.png",
+    "source": "https://tv.anime-eupho.com/character/#/yuuko"
+  },
+  "site:yuuko": {
+    "image": "https://tv.anime-eupho.com/img/character/yuuko.png",
+    "source": "https://tv.anime-eupho.com/character/#/yuuko"
+  },
+  "31832": {
+    "image": "https://tv.anime-eupho.com/img/character/mamiko.png",
+    "source": "https://tv.anime-eupho.com/character/#/mamiko"
+  },
+  "31833": {
+    "image": "https://tv.anime-eupho.com/img/character/michie.png",
+    "source": "https://tv.anime-eupho.com/character/#/michie"
+  },
+  "40739": {
+    "image": "https://tv2nd.anime-eupho.com/img/character/figure/mizore01.png",
+    "source": "https://tv2nd.anime-eupho.com/character/mizore/"
+  },
+  "42276": {
+    "image": "https://tv2nd.anime-eupho.com/img/character/figure/nozomi01.png",
+    "source": "https://tv2nd.anime-eupho.com/character/nozomi/"
+  },
+  "62994": {
+    "image": "https://komisan-official.com/character/img/naruse_visual.png?2",
+    "source": "https://komisan-official.com/character/"
+  },
+  "62995": {
+    "image": "https://komisan-official.com/character/img/kometani_visual.png?2",
+    "source": "https://komisan-official.com/character/"
+  },
+  "62999": {
+    "image": "https://komisan-official.com/character/img/kato_visual.png?2",
+    "source": "https://komisan-official.com/character/"
+  },
+  "63000": {
+    "image": "https://komisan-official.com/character/img/sasaki_visual.png?2",
+    "source": "https://komisan-official.com/character/"
   }
 }
