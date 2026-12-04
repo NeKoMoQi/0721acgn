@@ -4682,5 +4682,285 @@
   "148104": {
     "source": "https://majieku.com/#character",
     "image": "https://majieku.com/assets/img/character/chara4_main.png?ver=20260826"
+  },
+  "35454": {
+    "image": "https://novect.net/fatamorgana/images/jacopo.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "49953": {
+    "image": "https://bclover.jp/season1/images/character/character_image01.png",
+    "source": "https://bclover.jp/season1/character/character01.php"
+  },
+  "49954": {
+    "image": "https://bclover.jp/season1/images/character/character_image12.png",
+    "source": "https://bclover.jp/season1/character/character12.php"
+  },
+  "56746": {
+    "image": "https://bclover.jp/season1/images/character/character_image02.png",
+    "source": "https://bclover.jp/season1/character/character02.php"
+  },
+  "56747": {
+    "image": "https://bclover.jp/season1/images/character/character_image03.png",
+    "source": "https://bclover.jp/season1/character/character03.php"
+  },
+  "56748": {
+    "image": "https://bclover.jp/season1/images/character/character_image04.png",
+    "source": "https://bclover.jp/season1/character/character04.php"
+  },
+  "56749": {
+    "image": "https://bclover.jp/season1/images/character/character_image05.png",
+    "source": "https://bclover.jp/season1/character/character05.php"
+  },
+  "56750": {
+    "image": "https://bclover.jp/season1/images/character/character_image06.png",
+    "source": "https://bclover.jp/season1/character/character06.php"
+  },
+  "56751": {
+    "image": "https://bclover.jp/season1/images/character/character_image07.png",
+    "source": "https://bclover.jp/season1/character/character07.php"
+  },
+  "56752": {
+    "image": "https://bclover.jp/season1/images/character/character_image08.png",
+    "source": "https://bclover.jp/season1/character/character08.php"
+  },
+  "56753": {
+    "image": "https://bclover.jp/season1/images/character/character_image09.png",
+    "source": "https://bclover.jp/season1/character/character09.php"
+  },
+  "56754": {
+    "image": "https://bclover.jp/season1/images/character/character_image10.png",
+    "source": "https://bclover.jp/season1/character/character10.php"
+  },
+  "56755": {
+    "image": "https://bclover.jp/season1/images/character/character_image11.png",
+    "source": "https://bclover.jp/season1/character/character11.php"
+  },
+  "57117": {
+    "image": "https://bclover.jp/season1/images/character/character_image13.png",
+    "source": "https://bclover.jp/season1/character/character13.php"
+  },
+  "57118": {
+    "image": "https://bclover.jp/season1/images/character/character_image14.png",
+    "source": "https://bclover.jp/season1/character/character14.php"
+  },
+  "57119": {
+    "image": "https://bclover.jp/season1/images/character/character_image15.png",
+    "source": "https://bclover.jp/season1/character/character15.php"
+  },
+  "57120": {
+    "image": "https://bclover.jp/season1/images/character/character_image16.png",
+    "source": "https://bclover.jp/season1/character/character16.php"
+  },
+  "57121": {
+    "image": "https://bclover.jp/season1/images/character/character_image17.png",
+    "source": "https://bclover.jp/season1/character/character17.php"
+  },
+  "57404": {
+    "image": "https://bclover.jp/season1/images/character/character_image18.png",
+    "source": "https://bclover.jp/season1/character/character18.php"
+  },
+  "57405": {
+    "image": "https://bclover.jp/season1/images/character/character_image19.png",
+    "source": "https://bclover.jp/season1/character/character19.php"
+  },
+  "57406": {
+    "image": "https://bclover.jp/season1/images/character/character_image20.png",
+    "source": "https://bclover.jp/season1/character/character20.php"
+  },
+  "60512": {
+    "image": "https://bclover.jp/season1/images/character/character_image21.png",
+    "source": "https://bclover.jp/season1/character/character21.php"
+  },
+  "60513": {
+    "image": "https://bclover.jp/season1/images/character/character_image24.png",
+    "source": "https://bclover.jp/season1/character/character24.php"
+  },
+  "60514": {
+    "image": "https://bclover.jp/season1/images/character/character_image25.png",
+    "source": "https://bclover.jp/season1/character/character25.php"
+  },
+  "60515": {
+    "image": "https://bclover.jp/season1/images/character/character_image26.png",
+    "source": "https://bclover.jp/season1/character/character26.php"
+  },
+  "60516": {
+    "image": "https://bclover.jp/season1/images/character/character_image27.png",
+    "source": "https://bclover.jp/season1/character/character27.php"
+  },
+  "60517": {
+    "image": "https://bclover.jp/season1/images/character/character_image28.png",
+    "source": "https://bclover.jp/season1/character/character28.php"
+  },
+  "60518": {
+    "image": "https://bclover.jp/season1/images/character/character_image29.png",
+    "source": "https://bclover.jp/season1/character/character29.php"
+  },
+  "60519": {
+    "image": "https://bclover.jp/season1/images/character/character_image22.png",
+    "source": "https://bclover.jp/season1/character/character22.php"
+  },
+  "60520": {
+    "image": "https://bclover.jp/season1/images/character/character_image23.png",
+    "source": "https://bclover.jp/season1/character/character23.php"
+  },
+  "60851": {
+    "image": "https://bclover.jp/season1/images/character/character_image30.png",
+    "source": "https://bclover.jp/season1/character/character30.php"
+  },
+  "64320": {
+    "image": "https://novect.net/fatamorgana/images/maid.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64321": {
+    "image": "https://novect.net/fatamorgana/images/michel.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64322": {
+    "image": "https://novect.net/fatamorgana/images/wh1.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64323": {
+    "image": "https://novect.net/fatamorgana/images/mell.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64324": {
+    "image": "https://novect.net/fatamorgana/images/nellie.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64325": {
+    "image": "https://novect.net/fatamorgana/images/theman.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64326": {
+    "image": "https://novect.net/fatamorgana/images/paul.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "64327": {
+    "image": "https://novect.net/fatamorgana/images/maria.png",
+    "source": "https://novect.net/fatamorgana/"
+  },
+  "66912": {
+    "image": "https://bclover.jp/season1/images/character/character_image46.png",
+    "source": "https://bclover.jp/season1/character/character46.php"
+  },
+  "66913": {
+    "image": "https://bclover.jp/season1/images/character/character_image31.png",
+    "source": "https://bclover.jp/season1/character/character31.php"
+  },
+  "66914": {
+    "image": "https://bclover.jp/season1/images/character/character_image33.png",
+    "source": "https://bclover.jp/season1/character/character33.php"
+  },
+  "66915": {
+    "image": "https://bclover.jp/season1/images/character/character_image34.png",
+    "source": "https://bclover.jp/season1/character/character34.php"
+  },
+  "66916": {
+    "image": "https://bclover.jp/season1/images/character/character_image35.png",
+    "source": "https://bclover.jp/season1/character/character35.php"
+  },
+  "66917": {
+    "image": "https://bclover.jp/season1/images/character/character_image36.png",
+    "source": "https://bclover.jp/season1/character/character36.php"
+  },
+  "66918": {
+    "image": "https://bclover.jp/season1/images/character/character_image32.png",
+    "source": "https://bclover.jp/season1/character/character32.php"
+  },
+  "66919": {
+    "image": "https://bclover.jp/season1/images/character/character_image56.png",
+    "source": "https://bclover.jp/season1/character/character56.php"
+  },
+  "66920": {
+    "image": "https://bclover.jp/season1/images/character/character_image41.png",
+    "source": "https://bclover.jp/season1/character/character41.php"
+  },
+  "66921": {
+    "image": "https://bclover.jp/season1/images/character/character_image42.png",
+    "source": "https://bclover.jp/season1/character/character42.php"
+  },
+  "66922": {
+    "image": "https://bclover.jp/season1/images/character/character_image43.png",
+    "source": "https://bclover.jp/season1/character/character43.php"
+  },
+  "66924": {
+    "image": "https://bclover.jp/season1/images/character/character_image38.png",
+    "source": "https://bclover.jp/season1/character/character38.php"
+  },
+  "66925": {
+    "image": "https://bclover.jp/season1/images/character/character_image39.png",
+    "source": "https://bclover.jp/season1/character/character39.php"
+  },
+  "66926": {
+    "image": "https://bclover.jp/season1/images/character/character_image44.png",
+    "source": "https://bclover.jp/season1/character/character44.php"
+  },
+  "66927": {
+    "image": "https://bclover.jp/season1/images/character/character_image45.png",
+    "source": "https://bclover.jp/season1/character/character45.php"
+  },
+  "121981": {
+    "image": "https://bclover.jp/season1/images/character/character_image49.png",
+    "source": "https://bclover.jp/season1/character/character49.php"
+  },
+  "121982": {
+    "image": "https://bclover.jp/season1/images/character/character_image54.png",
+    "source": "https://bclover.jp/season1/character/character54.php"
+  },
+  "121983": {
+    "image": "https://bclover.jp/assets/img/character/full/main/nacht.png",
+    "source": "https://bclover.jp/character/nacht.php"
+  },
+  "121984": {
+    "image": "https://bclover.jp/season1/images/character/character_image48.png",
+    "source": "https://bclover.jp/season1/character/character48.php"
+  },
+  "121985": {
+    "image": "https://bclover.jp/season1/images/character/character_image50.png",
+    "source": "https://bclover.jp/season1/character/character50.php"
+  },
+  "121986": {
+    "image": "https://bclover.jp/season1/images/character/character_image51.png",
+    "source": "https://bclover.jp/season1/character/character51.php"
+  },
+  "121987": {
+    "image": "https://bclover.jp/season1/images/character/character_image57.png",
+    "source": "https://bclover.jp/season1/character/character57.php"
+  },
+  "121988": {
+    "image": "https://bclover.jp/season1/images/character/character_image58.png",
+    "source": "https://bclover.jp/season1/character/character58.php"
+  },
+  "121989": {
+    "image": "https://bclover.jp/season1/images/character/character_image52.png",
+    "source": "https://bclover.jp/season1/character/character52.php"
+  },
+  "121991": {
+    "image": "https://bclover.jp/season1/images/character/character_image53.png",
+    "source": "https://bclover.jp/season1/character/character53.php"
+  },
+  "121995": {
+    "image": "https://bclover.jp/season1/images/character/character_image59.png",
+    "source": "https://bclover.jp/season1/character/character59.php"
+  },
+  "121996": {
+    "image": "https://bclover.jp/season1/images/character/character_image60.png",
+    "source": "https://bclover.jp/season1/character/character60.php"
+  },
+  "121998": {
+    "image": "https://bclover.jp/season1/images/character/character_image61.png",
+    "source": "https://bclover.jp/season1/character/character61.php"
+  },
+  "122001": {
+    "image": "https://bclover.jp/season1/images/character/character_image62.png",
+    "source": "https://bclover.jp/season1/character/character62.php"
+  },
+  "122003": {
+    "image": "https://bclover.jp/season1/images/character/character_image63.png",
+    "source": "https://bclover.jp/season1/character/character63.php"
+  },
+  "122005": {
+    "image": "https://bclover.jp/season1/images/character/character_image47.png",
+    "source": "https://bclover.jp/season1/character/character47.php"
   }
 }
