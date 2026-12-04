@@ -4138,5 +4138,425 @@
   "223838": {
     "image": "https://www.ten-sura.com/4GfGdAp7/wp-content/themes/tensura_portal/assets/images/character/gunther/character-image.png?v=6",
     "source": "https://www.ten-sura.com/character/gunther"
+  },
+  "2358": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/luffy/img.jpg",
+    "source": "https://one-piece.com/character/luffy/index.html"
+  },
+  "2359": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/zoro/img.jpg",
+    "source": "https://one-piece.com/character/zoro/index.html"
+  },
+  "2360": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/nami/img.jpg",
+    "source": "https://one-piece.com/character/nami/index.html"
+  },
+  "2362": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/usopp/img.jpg",
+    "source": "https://one-piece.com/character/usopp/index.html"
+  },
+  "2363": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/sanji/img.jpg",
+    "source": "https://one-piece.com/character/sanji/index.html"
+  },
+  "2371": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/chopper/img.jpg",
+    "source": "https://one-piece.com/character/chopper/index.html"
+  },
+  "2372": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/robin/img.jpg",
+    "source": "https://one-piece.com/character/robin/index.html"
+  },
+  "2374": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/franky/img.jpg",
+    "source": "https://one-piece.com/character/franky/index.html"
+  },
+  "2375": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/brook/img.jpg",
+    "source": "https://one-piece.com/character/brook/index.html"
+  },
+  "2395": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Nojiko/img.jpg",
+    "source": "https://one-piece.com/character/Nojiko/index.html"
+  },
+  "2396": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Makino/img.jpg",
+    "source": "https://one-piece.com/character/Makino/index.html"
+  },
+  "2397": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Woop_Slap/img.jpg",
+    "source": "https://one-piece.com/character/Woop_Slap/index.html"
+  },
+  "2400": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Helmeppo/img.jpg",
+    "source": "https://one-piece.com/character/Helmeppo/index.html"
+  },
+  "2404": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Rika/img.jpg",
+    "source": "https://one-piece.com/character/Rika/index.html"
+  },
+  "2411": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Gaimon/img.jpg",
+    "source": "https://one-piece.com/character/Gaimon/index.html"
+  },
+  "2448": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Kaya/img.jpg",
+    "source": "https://one-piece.com/character/Kaya/index.html"
+  },
+  "2452": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Merry/img.jpg",
+    "source": "https://one-piece.com/character/Merry/index.html"
+  },
+  "2454": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Zeff/img.jpg",
+    "source": "https://one-piece.com/character/Zeff/index.html"
+  },
+  "2455": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Patty/img.jpg",
+    "source": "https://one-piece.com/character/Patty/index.html"
+  },
+  "2457": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Genzo/img.jpg",
+    "source": "https://one-piece.com/character/Genzo/index.html"
+  },
+  "2480": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Ben_Beckman/img.jpg",
+    "source": "https://one-piece.com/character/Ben_Beckman/index.html"
+  },
+  "2481": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Lucky_Roux/img.jpg",
+    "source": "https://one-piece.com/character/Lucky_Roux/index.html"
+  },
+  "2482": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Yasopp/img.jpg",
+    "source": "https://one-piece.com/character/Yasopp/index.html"
+  },
+  "2483": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Rockstar/img.jpg",
+    "source": "https://one-piece.com/character/Rockstar/index.html"
+  },
+  "3314": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/smoker/img.jpg",
+    "source": "https://one-piece.com/character/smoker/index.html"
+  },
+  "3315": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/tashigi/img.jpg",
+    "source": "https://one-piece.com/character/tashigi/index.html"
+  },
+  "3368": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/bellamy/img.jpg",
+    "source": "https://one-piece.com/character/bellamy/index.html"
+  },
+  "4089": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Iceberg/img.jpg",
+    "source": "https://one-piece.com/character/Iceberg/index.html"
+  },
+  "4091": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Kalifa/img.jpg",
+    "source": "https://one-piece.com/character/Kalifa/index.html"
+  },
+  "4092": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Paulie/img.jpg",
+    "source": "https://one-piece.com/character/Paulie/index.html"
+  },
+  "4098": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Peepley_Lulu/img.jpg",
+    "source": "https://one-piece.com/character/Peepley_Lulu/index.html"
+  },
+  "4099": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Tilestone/img.jpg",
+    "source": "https://one-piece.com/character/Tilestone/index.html"
+  },
+  "4121": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Blueno/img.jpg",
+    "source": "https://one-piece.com/character/Blueno/index.html"
+  },
+  "4246": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/kokoro/img.jpg",
+    "source": "https://one-piece.com/character/kokoro/index.html"
+  },
+  "4249": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Yokozuna/img.jpg",
+    "source": "https://one-piece.com/character/Yokozuna/index.html"
+  },
+  "4291": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Perona/img.jpg",
+    "source": "https://one-piece.com/character/Perona/index.html"
+  },
+  "4295": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Kumacy/img.jpg",
+    "source": "https://one-piece.com/character/Kumacy/index.html"
+  },
+  "4454": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Duval/img.jpg",
+    "source": "https://one-piece.com/character/Duval/index.html"
+  },
+  "4467": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/marco/img.jpg",
+    "source": "https://one-piece.com/character/marco/index.html"
+  },
+  "4499": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Momonga/img.jpg",
+    "source": "https://one-piece.com/character/Momonga/index.html"
+  },
+  "5513": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Saint_Charlos/img.jpg",
+    "source": "https://one-piece.com/character/Saint_Charlos/index.html"
+  },
+  "5778": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Jean_Bart/img.jpg",
+    "source": "https://one-piece.com/character/Jean_Bart/index.html"
+  },
+  "5780": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Bepo/img.jpg",
+    "source": "https://one-piece.com/character/Bepo/index.html"
+  },
+  "5796": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Jinbe/img.jpg",
+    "source": "https://one-piece.com/character/Jinbe/index.html"
+  },
+  "7454": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm01.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "7636": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm10.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "7637": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm29.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "7638": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm03.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "7639": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm05.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "7659": {
+    "image": "https://uploads1.yugioh.com/character/106/detail/detail/seto-lg.png?1384804995",
+    "source": "https://www.yugioh.com/characters/seto"
+  },
+  "18160": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm06.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "18161": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm02.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "34040": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Princess_Shirahoshi/img.jpg",
+    "source": "https://one-piece.com/character/Princess_Shirahoshi/index.html"
+  },
+  "60874": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/cavendish/img.jpg",
+    "source": "https://one-piece.com/character/cavendish/index.html"
+  },
+  "60875": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/suleiman/img.jpg",
+    "source": "https://one-piece.com/character/suleiman/index.html"
+  },
+  "60876": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/bartolomeo/img.jpg",
+    "source": "https://one-piece.com/character/bartolomeo/index.html"
+  },
+  "60890": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/gancho/img.jpg",
+    "source": "https://one-piece.com/character/gancho/index.html"
+  },
+  "60891": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Manshelly/img.jpg",
+    "source": "https://one-piece.com/character/Manshelly/index.html"
+  },
+  "60892": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/leo/img.jpg",
+    "source": "https://one-piece.com/character/leo/index.html"
+  },
+  "60896": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/kab/img.jpg",
+    "source": "https://one-piece.com/character/kab/index.html"
+  },
+  "60897": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/bian/img.jpg",
+    "source": "https://one-piece.com/character/bian/index.html"
+  },
+  "60899": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/wicca/img.jpg",
+    "source": "https://one-piece.com/character/wicca/index.html"
+  },
+  "61278": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/CharlotteLinlin/img.jpg",
+    "source": "https://one-piece.com/character/CharlotteLinlin/index.html"
+  },
+  "77703": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm17.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "85994": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm04ja.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "88525": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm53.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "88526": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm11.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "88527": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm07.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "88927": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Charlotte_Prin/img.jpg",
+    "source": "https://one-piece.com/character/Charlotte_Prin/index.html"
+  },
+  "92629": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/kyros/img.jpg",
+    "source": "https://one-piece.com/character/kyros/index.html"
+  },
+  "92630": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/rebecca/img.jpg",
+    "source": "https://one-piece.com/character/rebecca/index.html"
+  },
+  "105296": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Boa_Sandersonia/img.jpg",
+    "source": "https://one-piece.com/character/Boa_Sandersonia/index.html"
+  },
+  "105297": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Boa_Marigold/img.jpg",
+    "source": "https://one-piece.com/character/Boa_Marigold/index.html"
+  },
+  "105390": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/fujitora/img.jpg",
+    "source": "https://one-piece.com/character/fujitora/index.html"
+  },
+  "108558": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/kittonn/img.jpg",
+    "source": "https://one-piece.com/character/kittonn/index.html"
+  },
+  "108616": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm08.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "108617": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm09.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "108620": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm23.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "108630": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Salome/img.jpg",
+    "source": "https://one-piece.com/character/Salome/index.html"
+  },
+  "108632": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Killer_whale/img.jpg",
+    "source": "https://one-piece.com/character/Killer_whale/index.html"
+  },
+  "108678": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Sphinx/img.jpg",
+    "source": "https://one-piece.com/character/Sphinx/index.html"
+  },
+  "108900": {
+    "image": "https://one-piece.com/o/assets/images/anime/character/data/Penguin/img.jpg",
+    "source": "https://one-piece.com/character/Penguin/index.html"
+  },
+  "110214": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm34.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "110215": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm16.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "110216": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm47.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "110217": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm13.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "110219": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm14.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "110221": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm15.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "110222": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm12ja.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "112007": {
+    "image": "https://www.onepiece-film.jp/wordpress/wp-content/themes/onepiece-film-red/common/character/chara01.png",
+    "source": "https://www.onepiece-film.jp/wordpress/wp-content/themes/onepiece-film-red/common/character/index.html"
+  },
+  "112008": {
+    "image": "https://www.onepiece-film.jp/wordpress/wp-content/themes/onepiece-film-red/common/character/chara02.png",
+    "source": "https://www.onepiece-film.jp/wordpress/wp-content/themes/onepiece-film-red/common/character/chara02_en.html"
+  },
+  "139094": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm22.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "139095": {
+    "image": "https://uploads3.yugioh.com/character/144/detail/detail/lumis-lg.png?1384804308",
+    "source": "https://www.yugioh.com/characters/lumis"
+  },
+  "139096": {
+    "image": "https://uploads1.yugioh.com/character/154/detail/detail/umbra-lg.png?1384804349",
+    "source": "https://www.yugioh.com/characters/umbra"
+  },
+  "139098": {
+    "image": "https://uploads3.yugioh.com/character/105/detail/detail/aknadin-lg.png?1384808163",
+    "source": "https://www.yugioh.com/characters/aknadin"
+  },
+  "141115": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm24.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "170741": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm40ja.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "170765": {
+    "image": "https://uploads2.yugioh.com/character/103/detail/detail/mahad-lrg.png?1393276444",
+    "source": "https://www.yugioh.com/characters/mahad"
+  },
+  "178717": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm48.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "178724": {
+    "image": "https://uploads2.yugioh.com/character/140/detail/detail/isis-lg.png?1384886285",
+    "source": "https://www.yugioh.com/characters/isis"
+  },
+  "178725": {
+    "image": "https://uploads4.yugioh.com/character/151/detail/detail/shada-lg.png?1384805226",
+    "source": "https://www.yugioh.com/characters/shada"
+  },
+  "178726": {
+    "image": "https://uploads4.yugioh.com/character/143/detail/detail/karim-lg.png?1384804786",
+    "source": "https://www.yugioh.com/characters/karim"
+  },
+  "178728": {
+    "image": "https://uploads4.yugioh.com/character/148/detail/detail/rafael-lrg.png?1393275999",
+    "source": "https://www.yugioh.com/characters/rafael"
+  },
+  "178729": {
+    "image": "https://www.konami.com/yugioh/duel_links/ja/series/images/character/dm50.png",
+    "source": "https://www.konami.com/yugioh/duel_links/ja/series/dm/"
+  },
+  "205773": {
+    "image": "https://uploads2.yugioh.com/character/9/detail/detail/dartz-l.png?1375717105",
+    "source": "https://www.yugioh.com/characters/dartz"
   }
 }
