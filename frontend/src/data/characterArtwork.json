@@ -5370,5 +5370,17 @@
   "63000": {
     "image": "https://komisan-official.com/character/img/sasaki_visual.png?2",
     "source": "https://komisan-official.com/character/"
+  },
+  "156": {
+    "image": "https://www.marv.jp/special/game/ds/mushishi/images/chara/chara_gk.gif",
+    "source": "https://www.marv.jp/special/game/ds/mushishi/character.html"
+  },
+  "5472": {
+    "image": "https://www.marv.jp/special/game/ds/mushishi/images/chara/chara_kt.gif",
+    "source": "https://www.marv.jp/special/game/ds/mushishi/character.html"
+  },
+  "5474": {
+    "image": "https://www.marv.jp/special/game/ds/mushishi/images/chara/chara_kd.gif",
+    "source": "https://www.marv.jp/special/game/ds/mushishi/character.html"
   }
 }
