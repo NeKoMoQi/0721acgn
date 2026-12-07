@@ -44,7 +44,7 @@ public class Live2dAgentService {
             不输出 JSON 到正文，不重复图片链接，不输出推理过程。成功后服务器生成地点列表，无需重复写长篇讲解。
             没有实时开放状态、禁入及列车班次数据，不能编造。公共交通尚未接入；若要求电车，先说明限制并询问是否仅规划站点顺序与步行段。
             """;
-    private final DeepSeekClient client;
+    private final QwenClient client;
     private final PilgrimageCatalog catalog;
     private final PilgrimagePlanValidator validator;
     private final AgentAssets assets;
@@ -54,7 +54,7 @@ public class Live2dAgentService {
     private final Map<String, Session> sessions = new LinkedHashMap<>();
     private final Semaphore capacity = new Semaphore(4);
 
-    public Live2dAgentService(DeepSeekClient client, PilgrimageCatalog catalog, PilgrimagePlanValidator validator,
+    public Live2dAgentService(QwenClient client, PilgrimageCatalog catalog, PilgrimagePlanValidator validator,
                              AgentAssets assets, PilgrimageDataStore store) {
         this.client = client;
         this.catalog = catalog;
@@ -82,7 +82,7 @@ public class Live2dAgentService {
             throw new IllegalArgumentException("请输入 1～2000 字的问题");
         String mode = request.getMode() == null ? "route" : request.getMode();
         if (!List.of("route", "chat").contains(mode)) throw new IllegalArgumentException("不支持的对话模式");
-        if (!client.configured()) throw new IllegalStateException("DeepSeek 尚未配置，请在服务器设置 DEEPSEEK_API_KEY");
+        if (!client.configured()) throw new IllegalStateException("Qwen 尚未配置，请在服务器设置 QWEN_API_KEY");
         Session session = session(request.getConversationId(), mode, request.getOwnerKey());
         if (!session.lock.tryLock()) throw new IllegalArgumentException("上一条消息仍在处理中，请等待完成");
         try {

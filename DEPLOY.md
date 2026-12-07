@@ -127,14 +127,14 @@ Remove-Item C:\apps\0721acgn-server\maintenance.flag              # 恢复
 
 ## 圣地巡礼 Agent v2（2026-10-27 合并）
 
-从百度千帆 AppBuilder 换成站内后端直连 DeepSeek 的工具 Agent，并补上角色卡、知识检索、账号行程与会话恢复。沿用现有 Java 17 / Spring Boot 3 / Vue，没有新增生产依赖，也没有另建数据库。
+从百度千帆 AppBuilder 换成站内后端直连 Qwen 的工具 Agent，并补上角色卡、知识检索、账号行程与会话恢复。沿用现有 Java 17 / Spring Boot 3 / Vue，没有新增生产依赖，也没有另建数据库。
 
 - 角色卡：`backend/src/main/resources/agent/character.md`（猫娘口吻、称呼「主人」、适量「喵~」）；路线与闲聊都实际加载。可用 `live2d.agent.assets-dir` 指向外部完整资源目录，30 秒内热加载。
 - 知识库：`backend/src/main/resources/agent/knowledge/index.json` + 5 份 Markdown（行程编排、复拍礼仪、交通边界、资料核验、多作品主题），每篇带来源与更新时间；按问题检索，前端显示「本次检索参考」。
 - 数据库增量：在**现有 PostgreSQL 业务库**执行 `backend/sql/pilgrimage_agent_v2.sql`，只新增 4 张辅助表（`tb_pilgrimage_alias`、`tb_pilgrimage_spot_info`、`tb_pilgrimage_route`、`tb_pilgrimage_session`），原 `tb_xunli` / `tb_xunlipoint` 不动。脚本可重复执行，不清数据。
 - 行程接口：`/api/xunli/agent/routes`（GET 列表 / POST 保存 / GET `{id}` 读取 / DELETE 删除），要求登录 `token`，按账号隔离。
 - 流式接口：`POST /acgn/live2d/agent/stream`（SSE）；`server.js` 反代需保持流式，不要缓冲整段响应。
-- 配置：设置环境变量 `DEEPSEEK_API_KEY`，可选 `live2d.agent.deepseek.base-url`（默认 `https://api.deepseek.com`）、`live2d.agent.deepseek.model`（默认 `deepseek-flash`）。旧的 `live2d.agent.appbuilder.*` 已不再使用。
+- 配置：设置服务端环境变量 `QWEN_API_KEY`。可选 `QWEN_BASE_URL`（默认使用阿里云百炼中国内地端点）和 `QWEN_MODEL`（默认 `qwen3.8-flash`）。旧的 DeepSeek 配置已停用。
 - 注意：SSE 依赖 Servlet 异步，`DemoFilter` 必须 `@WebFilter(..., asyncSupported = true)`，否则流式接口会 500。
 
 上线步骤：备份源码与私有配置 → 执行增量 SQL → `mvn -DskipTests package` 并重启 API → `npm run build-only` 刷新 dist → 检查代理未缓冲 SSE。未执行 SQL 时保存/读取行程会明确提示数据库未就绪，不会静默失败。

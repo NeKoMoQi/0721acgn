@@ -16,31 +16,32 @@ import java.util.concurrent.*;
 import java.util.concurrent.atomic.AtomicReference;
 import java.util.function.Consumer;
 
-/** Direct streaming DeepSeek transport with cancellable asynchronous HTTP and no secret-bearing errors. */
+/** Direct streaming Qwen transport with cancellable asynchronous HTTP and no secret-bearing errors. */
 @Component
-public class DeepSeekClient {
+public class QwenClient {
     private final ObjectMapper json = new ObjectMapper();
     private final HttpClient transport = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(8))
             .followRedirects(HttpClient.Redirect.NEVER).build();
-    @Value("${live2d.agent.deepseek.api-key:${DEEPSEEK_API_KEY:}}")
+    @Value("${live2d.agent.qwen.api-key:${QWEN_API_KEY:}}")
     private String apiKey;
-    @Value("${live2d.agent.deepseek.base-url:https://api.deepseek.com}")
+    @Value("${live2d.agent.qwen.base-url:${QWEN_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}}")
     private String baseUrl;
-    @Value("${live2d.agent.deepseek.model:deepseek-flash}")
+    @Value("${live2d.agent.qwen.model:${QWEN_MODEL:qwen3.8-flash}}")
     private String model;
 
     public boolean configured() { return apiKey != null && !apiKey.isBlank(); }
 
     public ObjectNode complete(List<JsonNode> messages, ArrayNode tools, AgentRun run, Consumer<String> onText) {
-        if (!configured()) throw new IllegalStateException("DeepSeek 尚未配置，请在服务器设置 DEEPSEEK_API_KEY");
+        if (!configured()) throw new IllegalStateException("Qwen 尚未配置，请在服务器设置 QWEN_API_KEY");
         run.check();
         ObjectNode body = json.createObjectNode().put("model", model).put("stream", true)
                 .put("max_tokens", 4096).put("temperature", 0.4);
-        body.putObject("thinking").put("type", "disabled");
+        body.put("enable_thinking", false);
         body.set("messages", json.valueToTree(messages));
         if (tools != null && !tools.isEmpty()) {
             body.set("tools", tools);
             body.put("tool_choice", "auto");
+            body.put("parallel_tool_calls", false);
         }
         var request = HttpRequest.newBuilder(URI.create(baseUrl.replaceAll("/+$", "") + "/chat/completions"))
                 .timeout(Duration.ofSeconds(85)).header("Content-Type", "application/json")
@@ -63,7 +64,7 @@ public class DeepSeekClient {
             while (true) {
                 run.check();
                 if (System.nanoTime() - reply.lastActivity > 20_000_000_000L)
-                    throw new IllegalStateException("连接 DeepSeek 超时或中断，请稍后重试");
+                    throw new IllegalStateException("连接 Qwen 超时或中断，请稍后重试");
                 try { return reply.completion.get(200, TimeUnit.MILLISECONDS); }
                 catch (TimeoutException ignored) { /* Poll the request deadline without blocking cancellation. */ }
             }
@@ -72,7 +73,7 @@ public class DeepSeekClient {
             Throwable cause = error.getCause();
             if (cause instanceof IllegalStateException failure) throw failure;
             if (cause instanceof CancellationException) throw new CancellationException();
-            throw new IllegalStateException("连接 DeepSeek 超时或中断，请稍后重试", cause);
+            throw new IllegalStateException("连接 Qwen 超时或中断，请稍后重试", cause);
         } catch (InterruptedException error) {
             Thread.currentThread().interrupt();
             throw new CancellationException();
@@ -85,10 +86,10 @@ public class DeepSeekClient {
 
     private IllegalStateException providerError(int status) {
         String message = switch (status) {
-            case 401, 403 -> "DeepSeek 密钥或访问权限无效，请检查服务器配置";
-            case 402 -> "DeepSeek 账户余额不足";
-            case 429 -> "DeepSeek 当前请求较多，请稍后重试";
-            default -> "DeepSeek 服务暂时不可用（HTTP " + status + "）";
+            case 401, 403 -> "Qwen 密钥或访问权限无效，请检查服务器配置";
+            case 402 -> "Qwen 账户余额不足";
+            case 429 -> "Qwen 当前请求较多，请稍后重试";
+            default -> "Qwen 服务暂时不可用（HTTP " + status + "）";
         };
         return new IllegalStateException(message);
     }
@@ -137,7 +138,7 @@ public class DeepSeekClient {
                     return;
                 }
                 JsonNode chunk = json.readTree(data);
-                if (chunk.has("error")) throw new IllegalStateException("DeepSeek 返回了错误，请稍后重试");
+                if (chunk.has("error")) throw new IllegalStateException("Qwen 返回了错误，请稍后重试");
                 for (JsonNode choice : chunk.path("choices")) {
                     if (choice.hasNonNull("finish_reason")) finishReason = choice.get("finish_reason").asText();
                     JsonNode delta = choice.path("delta");

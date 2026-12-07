@@ -18,14 +18,14 @@ import static org.mockito.Mockito.*;
 class PilgrimageAgentTests {
     private final ObjectMapper json = new ObjectMapper();
     private final PilgrimagePlanValidator validator = new PilgrimagePlanValidator();
-    private DeepSeekClient client;
+    private QwenClient client;
     private XunliService source;
     private PilgrimageCatalog catalog;
     private Live2dAgentService service;
     private PilgrimageDataStore store;
 
     @BeforeEach void setup() {
-        client = mock(DeepSeekClient.class);
+        client = mock(QwenClient.class);
         when(client.configured()).thenReturn(true);
         source = mock(XunliService.class);
         when(source.getPickerXunliPointList()).thenReturn(List.of(point(1, "宇治桥", 135.806, 34.891), point(2, "宇治川", 135.808, 34.893)));

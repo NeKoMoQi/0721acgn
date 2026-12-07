@@ -1,7 +1,7 @@
 package com.example.demo.service;
 
 import com.example.demo.service.agent.AgentRun;
-import com.example.demo.service.agent.DeepSeekClient;
+import com.example.demo.service.agent.QwenClient;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.sun.net.httpserver.HttpServer;
@@ -15,9 +15,9 @@ import java.util.*;
 import java.util.concurrent.*;
 import static org.junit.jupiter.api.Assertions.*;
 
-class DeepSeekClientTests {
+class QwenClientTests {
     private HttpServer server;
-    private DeepSeekClient client;
+    private QwenClient client;
     private final ObjectMapper json = new ObjectMapper();
     private String captured;
     private String response;
@@ -26,7 +26,7 @@ class DeepSeekClientTests {
     @BeforeEach void setup() throws Exception {
         server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
         response = ""; status = 200;
-        server.createContext("/chat/completions", exchange -> {
+        server.createContext("/compatible-mode/v1/chat/completions", exchange -> {
             captured = new String(exchange.getRequestBody().readAllBytes(), StandardCharsets.UTF_8);
             exchange.getResponseHeaders().set("Content-Type", "text/event-stream");
             exchange.sendResponseHeaders(status, 0);
@@ -36,10 +36,10 @@ class DeepSeekClientTests {
             }
         });
         server.start();
-        client = new DeepSeekClient();
+        client = new QwenClient();
         ReflectionTestUtils.setField(client, "apiKey", "test-secret-never-returned");
-        ReflectionTestUtils.setField(client, "baseUrl", "http://127.0.0.1:" + server.getAddress().getPort());
-        ReflectionTestUtils.setField(client, "model", "deepseek-flash");
+        ReflectionTestUtils.setField(client, "baseUrl", "http://127.0.0.1:" + server.getAddress().getPort() + "/compatible-mode/v1/");
+        ReflectionTestUtils.setField(client, "model", "qwen3.8-flash");
     }
 
     @AfterEach void stop() { server.stop(0); }
@@ -59,7 +59,11 @@ class DeepSeekClientTests {
         assertEquals(List.of("京都", "巡礼"), deltas);
         JsonNode sent = json.readTree(captured);
         assertTrue(sent.path("stream").asBoolean());
-        assertEquals("disabled", sent.at("/thinking/type").asText());
+        assertEquals("qwen3.8-flash", sent.path("model").asText());
+        assertTrue(sent.path("enable_thinking").isBoolean());
+        assertFalse(sent.path("enable_thinking").asBoolean());
+        assertFalse(sent.has("thinking"));
+        assertFalse(sent.has("tools"));
         assertFalse(captured.contains("test-secret"));
     }
 
@@ -67,7 +71,14 @@ class DeepSeekClientTests {
         response = chunk(Map.of("tool_calls", List.of(Map.of("index", 0, "id", "c1", "function", Map.of("name", "search_spots", "arguments", "{\"keywords\":")))), null)
                 + chunk(Map.of("tool_calls", List.of(Map.of("index", 0, "function", Map.of("arguments", "[\"宇治\"]}")))), null)
                 + chunk(Map.of(), "tool_calls") + "data: [DONE]\n\n";
-        var result = client.complete(List.of(), json.createArrayNode(), new AgentRun(), value -> fail("Tool JSON must not be shown"));
+        var tools = json.createArrayNode();
+        tools.addObject().put("type", "function").putObject("function").put("name", "search_spots");
+        var result = client.complete(List.of(), tools, new AgentRun(), value -> fail("Tool JSON must not be shown"));
+        var sent = json.readTree(captured);
+        assertEquals(tools, sent.path("tools"));
+        assertEquals("auto", sent.path("tool_choice").asText());
+        assertTrue(sent.path("parallel_tool_calls").isBoolean());
+        assertFalse(sent.path("parallel_tool_calls").asBoolean());
         assertEquals("search_spots", result.at("/tool_calls/0/function/name").asText());
         assertEquals("宇治", json.readTree(result.at("/tool_calls/0/function/arguments").asText()).at("/keywords/0").asText());
     }

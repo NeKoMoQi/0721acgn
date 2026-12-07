@@ -45,7 +45,7 @@ class Live2dAgentControllerTests {
     }
 
     @Test void configurationErrorIsAnErrorEventNotAFakePlan() throws Exception {
-        when(service.run(any(), any(), any())).thenThrow(new IllegalStateException("DeepSeek 尚未配置"));
+        when(service.run(any(), any(), any())).thenThrow(new IllegalStateException("Qwen 尚未配置"));
         var result = mvc.perform(post("/acgn/live2d/agent/stream").contentType("application/json").content("{\"query\":\"宇治\"}"))
                 .andExpect(request().asyncStarted()).andReturn();
         result.getAsyncResult(5_000);

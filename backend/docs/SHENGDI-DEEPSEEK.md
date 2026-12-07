@@ -1,4 +1,6 @@
-# 圣地巡礼 DeepSeek Agent
+# 圣地巡礼 Qwen Agent
+
+2026-12-07：模型已从 DeepSeek 切换为与「AI 智能」相同的 Qwen3.8 Flash。已有巡礼部署只需更新后端配置和程序。
 
 2026-10-27 v2：从百度千帆 AppBuilder 迁移为站内后端管理的工具 Agent，补齐独立猫娘角色卡、知识检索、账号行程和会话持久化。沿用 Java 17 / Spring Boot 3 和 Vue，无新增生产依赖。继续使用现有 PostgreSQL，在原库中执行增量表迁移，不另建业务数据库。
 
@@ -31,7 +33,7 @@ live2d.agent.assets-dir=C:/apps/0721acgn-agent
 ## 工作逻辑
 
 1. 前端 POST `/acgn/live2d/agent/stream`，携带 `query`、`mode`（`route` / `chat`）和可选的 `conversationId`。
-2. 后端负责可信提示词和会话，直接调用 DeepSeek Chat Completions，开启流式、明确关闭深度思考。客户端传来的 `systemHint` 不会成为系统指令。
+2. 后端负责可信提示词和会话，直接调用 Qwen Chat Completions，开启流式、明确关闭深度思考。客户端传来的 `systemHint` 不会成为系统指令。
 3. 路线模式下模型调用 `search_spots`：把自然语言拆成作品、城市与地点短词，检索站内具体取景点；不知道收录情况时先查目录。关键词为或匹配，城市额外过滤。没有结果不塞随机景点。
 4. 模型调用 `submit_route`，提交完整的分天地点 ID、主题、推荐理由及出行方式。模型不生成图片链接或坐标。
 5. 后端检查候选范围、坐标、每天点数、重复地点、明显不合理的长距离移动；失败则把错误返回模型修正。校验成功后从站内数据补齐名称、图片和坐标。
@@ -42,22 +44,22 @@ live2d.agent.assets-dir=C:/apps/0721acgn-agent
 
 ## 配置
 
-在运行后端的进程环境设置 `DEEPSEEK_API_KEY`，然后重启后端。密钥不放前端、不提交源码。
+在运行后端的进程环境设置 `QWEN_API_KEY`，然后重启后端。密钥不放前端、不提交源码。
 
 可选配置（见 `application.example.properties`，只合并以下设置，不覆盖数据库/OSS 配置）：
 
 ```properties
-live2d.agent.deepseek.api-key=${DEEPSEEK_API_KEY:}
-live2d.agent.deepseek.base-url=https://api.deepseek.com
-live2d.agent.deepseek.model=deepseek-flash
+live2d.agent.qwen.api-key=${QWEN_API_KEY:}
+live2d.agent.qwen.base-url=${QWEN_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}
+live2d.agent.qwen.model=${QWEN_MODEL:qwen3.8-flash}
 live2d.agent.assets-dir=
 ```
 
-`deepseek-flash` 为本次核对官方文档后的默认模型，可改为账号可用的其他 DeepSeek 模型。base-url 不含 `/chat/completions`，代码会追加。旧的 `live2d.agent.appbuilder.*` 不再使用，可从私有配置中移除。
+`qwen3.8-flash` 沿用「AI 智能」的默认模型。默认使用阿里云百炼中国内地（北京）端点，设置 QWEN_BASE_URL 可匹配所用密钥的端点。可配置为账号可用、支持关闭思考和流式工具调用的 Qwen 模型。base-url 不含 `/chat/completions`，代码会追加。旧的 `live2d.agent.deepseek.*` 和 `live2d.agent.appbuilder.*` 已停用。
 
 Windows 计划任务部署时，环境变量必须对运行后端的任务账号/进程有效；在另一个终端临时设置不会自动传给已有任务。也可以在服务器私有 `application.properties` 设置 API key，勿加入更新包。
 
-官方协议依据：[Chat Completions](https://api-docs.deepseek.com/api/create-chat-completion/)、[工具调用](https://api-docs.deepseek.com/guides/tool_calls/)。
+官方协议依据：[Chat Completions](https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions)、[工具调用](https://www.alibabacloud.com/help/en/model-studio/qwen-function-calling)。
 
 ## 接口与前端
 
@@ -73,7 +75,7 @@ Windows 计划任务部署时，环境变量必须对运行后端的任务账号
 
 每 10 秒心跳注释。前端支持停止生成、连接中断检测和 100 秒等待上限。后端连接超时 8 秒、单次读取超时 20 秒、任务检查期限 90 秒、SSE 超时 95 秒。取消会关闭正在使用的上游连接；数据库检索设置 10 秒语句超时。
 
-代理需保持流式转发，不能将整个响应读完再返回。后端发送 `X-Accel-Buffering: no` 和 `Cache-Control: no-cache, no-transform`。现有 Node 反代若使用 `upstream.pipe(response)` 可直接转发；若使用 Nginx，对本路径关闭 `proxy_buffering`，读取超时建议大于 100 秒，并避免 gzip 合并输出。旧 `/acgn/live2d/agent/chat` 仍返回原 `Result` 包装，供 Live2D bundle 兼容调用，同样走 DeepSeek。
+代理需保持流式转发，不能将整个响应读完再返回。后端发送 `X-Accel-Buffering: no` 和 `Cache-Control: no-cache, no-transform`。现有 Node 反代若使用 `upstream.pipe(response)` 可直接转发；若使用 Nginx，对本路径关闭 `proxy_buffering`，读取超时建议大于 100 秒，并避免 gzip 合并输出。旧 `/acgn/live2d/agent/chat` 仍返回原 `Result` 包装，供 Live2D bundle 兼容调用，同样走 Qwen。
 
 账号行程接口为 `/api/xunli/agent/routes`：GET 列表、POST `{title,plan}` 保存、GET `/{id}` 读取、DELETE `/{id}` 删除；均需原站点的有效 `token` 请求头，并按账号隔离。流式对话通过 `token` 或 `X-Acgn-Client` 绑定会话归属；身份只由服务器识别，不进入模型上下文。
 
@@ -112,12 +114,12 @@ Windows 计划任务部署时，环境变量必须对运行后端的任务账号
 
 ## 验证与部署
 
-本地使用模拟 DeepSeek、模拟巡礼点和模拟地图服务验证，不会调用真实付费 API：
+本地使用模拟模型、模拟巡礼点和模拟地图服务验证，不会调用真实付费 API：
 
 - 后端：地点检索/别名/访问状态、角色卡实际加载、外部知识文件与资料来源、账号行程重新校验与隔离、会话重启恢复，以及原有的 ID/重复坐标/跨城步行校验、按天保留、取消、流式和接口权限。
 - 隔离 PostgreSQL：迁移重复执行、真实 MyBatis 读写、行程去重、账号隔离、会话版本冲突均验证；没有连接业务数据库。
 - 前端：SSE 分段/UTF-8、错误/截断/错误类型、取消信号；桌面和 390px 手机实际浏览器操作检查按天切换、仅导入当天、停止保留原路线、模式隔离及新对话。
-- 前端类型检查、生产构建通过。地图与真实 DeepSeek 的外部服务质量及耗时仍需部署后联调。
+- 前端类型检查、生产构建通过。地图与线上模型的端到端耗时及外部服务质量仍需部署后联调。
 
 部署步骤：备份当前源码及私有配置；在现有 PostgreSQL 业务库执行 `backend/sql/pilgrimage_agent_v2.sql`；合并更新包；设置模型密钥和可选资源目录；后端正常构建并重启；前端正常构建并更新整份 dist；检查代理流式转发。不要只替换某个有 hash 的前端 JS 文件，也不要用示例配置覆盖真实配置。无需重建或导入一套地点数据库；未执行新增表迁移时会明确提示数据库未就绪。
 
