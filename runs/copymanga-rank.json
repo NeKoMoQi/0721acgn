@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-09T04:58:07Z",
+  "utc": "2026-12-10T08:58:17Z",
   "count": 50,
   "probe": {
     "/rank": {
@@ -57,9 +57,9 @@
       "rank": 3
     },
     {
-      "path_word": "kewangfuchoudezuiqiangyongzhe",
+      "path_word": "zhuanshengnulijuaodouchang",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/kewangfuchoudezuiqiangyongzhe",
+      "url": "https://www.mangacopy.com/comic/zhuanshengnulijuaodouchang",
       "rank": 4
     },
     {
@@ -75,9 +75,9 @@
       "rank": 6
     },
     {
-      "path_word": "xingqiyidefengman",
+      "path_word": "gujiantongxueyoujiaoliuzhangaizheng",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/xingqiyidefengman",
+      "url": "https://www.mangacopy.com/comic/gujiantongxueyoujiaoliuzhangaizheng",
       "rank": 7
     },
     {
@@ -87,15 +87,15 @@
       "rank": 8
     },
     {
-      "path_word": "xsjzmwls",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/xsjzmwls",
-      "rank": 9
-    },
-    {
       "path_word": "sanliufanpaidexueyuanshengcujji",
       "title": "",
       "url": "https://www.mangacopy.com/comic/sanliufanpaidexueyuanshengcujji",
+      "rank": 9
+    },
+    {
+      "path_word": "zheyangzijiukeyi",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/zheyangzijiukeyi",
       "rank": 10
     }
   ]
