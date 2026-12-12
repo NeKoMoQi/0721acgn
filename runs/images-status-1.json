@@ -1,10 +1,10 @@
 {
-  "utc": "2026-12-11T10:34:10Z",
-  "ok": 3,
+  "utc": "2026-12-12T10:43:22Z",
+  "ok": 1,
   "fail": 0,
-  "mapped": 4565,
-  "seconds": 6.3,
-  "rate": 0.5,
+  "mapped": 4566,
+  "seconds": 4.6,
+  "rate": 0.2,
   "shard": "1",
-  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/48764793589"
+  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/48964614381"
 }
