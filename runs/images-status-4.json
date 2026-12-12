@@ -1,10 +1,13 @@
 {
-  "utc": "2026-12-11T10:34:08Z",
-  "ok": 5,
-  "fail": 0,
+  "utc": "2026-12-12T10:43:12Z",
+  "ok": 0,
+  "fail": 1,
   "mapped": 4426,
-  "seconds": 5.5,
-  "rate": 0.9,
+  "seconds": 2.0,
+  "rate": 0.0,
+  "errors_sample": [
+    "https://bgm-api.anitabi.cn/img/pic/cover/l/41/27/697977_BtI22.jpg :: HTTPError"
+  ],
   "shard": "4",
-  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/48764793589"
+  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/48964614381"
 }
