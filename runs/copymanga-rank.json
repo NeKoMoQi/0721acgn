@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-12T10:41:11Z",
+  "utc": "2026-12-13T08:49:40Z",
   "count": 50,
   "probe": {
     "/rank": {
@@ -13,15 +13,15 @@
           "rank": 1
         },
         {
-          "path_word": "nagefanpaiguizutaixihuanmamajuesele",
+          "path_word": "wanwu1",
           "title": "",
-          "url": "https://www.mangacopy.com/comic/nagefanpaiguizutaixihuanmamajuesele",
+          "url": "https://www.mangacopy.com/comic/wanwu1",
           "rank": 2
         },
         {
-          "path_word": "xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
+          "path_word": "nagefanpaiguizutaixihuanmamajuesele",
           "title": "",
-          "url": "https://www.mangacopy.com/comic/xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
+          "url": "https://www.mangacopy.com/comic/nagefanpaiguizutaixihuanmamajuesele",
           "rank": 3
         }
       ]
@@ -45,57 +45,57 @@
       "rank": 1
     },
     {
+      "path_word": "wanwu1",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/wanwu1",
+      "rank": 2
+    },
+    {
       "path_word": "nagefanpaiguizutaixihuanmamajuesele",
       "title": "",
       "url": "https://www.mangacopy.com/comic/nagefanpaiguizutaixihuanmamajuesele",
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "path_word": "wangzhetianxia",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/wangzhetianxia",
+      "rank": 4
     },
     {
       "path_word": "xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
       "title": "",
       "url": "https://www.mangacopy.com/comic/xianggelilafulongtiyashizuolierenxiangshenzuofaqit",
-      "rank": 3
-    },
-    {
-      "path_word": "wanwu1",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/wanwu1",
-      "rank": 4
-    },
-    {
-      "path_word": "haizeiwang",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/haizeiwang",
       "rank": 5
     },
     {
-      "path_word": "quanzhiduzheshijiao",
+      "path_word": "kewangfuchoudezuiqiangyongzhe",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/quanzhiduzheshijiao",
+      "url": "https://www.mangacopy.com/comic/kewangfuchoudezuiqiangyongzhe",
       "rank": 6
-    },
-    {
-      "path_word": "xiangyaochengweiyingzhishilizhe",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/xiangyaochengweiyingzhishilizhe",
-      "rank": 7
-    },
-    {
-      "path_word": "zhuanshengnulijuaodouchang",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/zhuanshengnulijuaodouchang",
-      "rank": 8
-    },
-    {
-      "path_word": "nvyoudepengyou",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/nvyoudepengyou",
-      "rank": 9
     },
     {
       "path_word": "grandblue",
       "title": "",
       "url": "https://www.mangacopy.com/comic/grandblue",
+      "rank": 7
+    },
+    {
+      "path_word": "sanliufanpaidexueyuanshengcujji",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/sanliufanpaidexueyuanshengcujji",
+      "rank": 8
+    },
+    {
+      "path_word": "nvpengyoujiewoyixia",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/nvpengyoujiewoyixia",
+      "rank": 9
+    },
+    {
+      "path_word": "nvyoudepengyou",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/nvyoudepengyou",
       "rank": 10
     }
   ]
