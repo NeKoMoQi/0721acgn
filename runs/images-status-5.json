@@ -1,6 +1,10 @@
 {
-  "error": "no status line",
-  "log_tail": "shard map: 4472\nskip set: 51299\nto upload: 0\n",
+  "utc": "2026-12-14T09:08:03Z",
+  "ok": 1,
+  "fail": 0,
+  "mapped": 4473,
+  "seconds": 66.4,
+  "rate": 0.0,
   "shard": "5",
-  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/49089332721"
+  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/49250647130"
 }
