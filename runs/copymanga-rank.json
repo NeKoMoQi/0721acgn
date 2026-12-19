@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-18T23:48:50Z",
+  "utc": "2026-12-19T23:16:40Z",
   "count": 50,
   "probe": {
     "/rank": {
@@ -13,15 +13,15 @@
           "rank": 1
         },
         {
-          "path_word": "zaiyiderenbushinansheng",
+          "path_word": "modujingbingdenuli",
           "title": "",
-          "url": "https://www.mangacopy.com/comic/zaiyiderenbushinansheng",
+          "url": "https://www.mangacopy.com/comic/modujingbingdenuli",
           "rank": 2
         },
         {
-          "path_word": "yiquanchaoren",
+          "path_word": "guichuyinxiong",
           "title": "",
-          "url": "https://www.mangacopy.com/comic/yiquanchaoren",
+          "url": "https://www.mangacopy.com/comic/guichuyinxiong",
           "rank": 3
         }
       ]
@@ -45,57 +45,57 @@
       "rank": 1
     },
     {
-      "path_word": "zaiyiderenbushinansheng",
+      "path_word": "modujingbingdenuli",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/zaiyiderenbushinansheng",
+      "url": "https://www.mangacopy.com/comic/modujingbingdenuli",
       "rank": 2
     },
     {
-      "path_word": "yiquanchaoren",
+      "path_word": "guichuyinxiong",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/yiquanchaoren",
+      "url": "https://www.mangacopy.com/comic/guichuyinxiong",
       "rank": 3
-    },
-    {
-      "path_word": "quanzhiduzheshijiao",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/quanzhiduzheshijiao",
-      "rank": 4
     },
     {
       "path_word": "yaoguaiyuwo",
       "title": "",
       "url": "https://www.mangacopy.com/comic/yaoguaiyuwo",
+      "rank": 4
+    },
+    {
+      "path_word": "yiquanchaoren",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/yiquanchaoren",
       "rank": 5
+    },
+    {
+      "path_word": "quanzhiduzheshijiao",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/quanzhiduzheshijiao",
+      "rank": 6
     },
     {
       "path_word": "wanwu1",
       "title": "",
       "url": "https://www.mangacopy.com/comic/wanwu1",
-      "rank": 6
-    },
-    {
-      "path_word": "modujingbingdenuli",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/modujingbingdenuli",
       "rank": 7
     },
     {
-      "path_word": "wxycmyygsmxzdhgsh",
+      "path_word": "zaiyiderenbushinansheng",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/wxycmyygsmxzdhgsh",
+      "url": "https://www.mangacopy.com/comic/zaiyiderenbushinansheng",
       "rank": 8
     },
     {
-      "path_word": "gujiantongxueyoujiaoliuzhangaizheng",
+      "path_word": "mzdfzjnhdjndwzybgsjdkdelws",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/gujiantongxueyoujiaoliuzhangaizheng",
+      "url": "https://www.mangacopy.com/comic/mzdfzjnhdjndwzybgsjdkdelws",
       "rank": 9
     },
     {
-      "path_word": "shishijilingdishejishi",
+      "path_word": "nianshanglameiqingmeideaiguoyuchenzhong",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/shishijilingdishejishi",
+      "url": "https://www.mangacopy.com/comic/nianshanglameiqingmeideaiguoyuchenzhong",
       "rank": 10
     }
   ]
