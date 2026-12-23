@@ -1,13 +1,13 @@
 {
-  "utc": "2026-12-22T02:20:22Z",
+  "utc": "2026-12-23T00:40:30Z",
   "ok": 0,
   "fail": 1,
   "mapped": 4559,
-  "seconds": 3.1,
+  "seconds": 2.9,
   "rate": 0.0,
   "errors_sample": [
     "https://image.anitabi.cn/user/0/bangumi/300648/points/cyitg80-1775219398169.jpg?plan=h360 :: HTTPError"
   ],
   "shard": "2",
-  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/50952885140"
+  "run_url": "https://github.com/NeKoMoQi/0721acgn/actions/runs/51210467081"
 }
