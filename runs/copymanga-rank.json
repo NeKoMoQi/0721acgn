@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-30T01:27:35Z",
+  "utc": "2026-12-31T01:13:35Z",
   "count": 50,
   "probe": {
     "/rank": {
@@ -13,15 +13,15 @@
           "rank": 1
         },
         {
-          "path_word": "bxbfyqqfwdhzwlyczdqksl",
-          "title": "",
-          "url": "https://www.mangacopy.com/comic/bxbfyqqfwdhzwlyczdqksl",
-          "rank": 2
-        },
-        {
           "path_word": "hunhuan",
           "title": "",
           "url": "https://www.mangacopy.com/comic/hunhuan",
+          "rank": 2
+        },
+        {
+          "path_word": "bxbfyqqfwdhzwlyczdqksl",
+          "title": "",
+          "url": "https://www.mangacopy.com/comic/bxbfyqqfwdhzwlyczdqksl",
           "rank": 3
         }
       ]
@@ -45,15 +45,15 @@
       "rank": 1
     },
     {
-      "path_word": "bxbfyqqfwdhzwlyczdqksl",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/bxbfyqqfwdhzwlyczdqksl",
-      "rank": 2
-    },
-    {
       "path_word": "hunhuan",
       "title": "",
       "url": "https://www.mangacopy.com/comic/hunhuan",
+      "rank": 2
+    },
+    {
+      "path_word": "bxbfyqqfwdhzwlyczdqksl",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/bxbfyqqfwdhzwlyczdqksl",
       "rank": 3
     },
     {
@@ -63,27 +63,27 @@
       "rank": 4
     },
     {
-      "path_word": "yingfengongxueqingchuanshangyifu",
+      "path_word": "tianxiadiyirendeqignmeizhuma",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/yingfengongxueqingchuanshangyifu",
+      "url": "https://www.mangacopy.com/comic/tianxiadiyirendeqignmeizhuma",
       "rank": 5
     },
     {
-      "path_word": "Meguridokoro",
+      "path_word": "yingfengongxueqingchuanshangyifu",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/Meguridokoro",
+      "url": "https://www.mangacopy.com/comic/yingfengongxueqingchuanshangyifu",
       "rank": 6
-    },
-    {
-      "path_word": "yushenjieshaonvmendebukegaorenzhishj",
-      "title": "",
-      "url": "https://www.mangacopy.com/comic/yushenjieshaonvmendebukegaorenzhishj",
-      "rank": 7
     },
     {
       "path_word": "xingqiyidefengman",
       "title": "",
       "url": "https://www.mangacopy.com/comic/xingqiyidefengman",
+      "rank": 7
+    },
+    {
+      "path_word": "chaoziranwuzhuangdangdadang",
+      "title": "",
+      "url": "https://www.mangacopy.com/comic/chaoziranwuzhuangdangdadang",
       "rank": 8
     },
     {
@@ -93,9 +93,9 @@
       "rank": 9
     },
     {
-      "path_word": "xinyidenagerenyuanlaishigenzongkuang",
+      "path_word": "yanzhongqinmeihuyitingting",
       "title": "",
-      "url": "https://www.mangacopy.com/comic/xinyidenagerenyuanlaishigenzongkuang",
+      "url": "https://www.mangacopy.com/comic/yanzhongqinmeihuyitingting",
       "rank": 10
     }
   ]
